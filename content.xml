@@ -1,0 +1,2141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>flux</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260510014031X84XZ2</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260510014031QJDJF9</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.6</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value> LA REAL ISLA DE LEÓN </value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Conoce su historia y descubre porque tenemos que sentirnos orgullosos de vivir en ella</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>José Ramírez</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>flux</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.6</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1796648865697</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScore</key>
+    <value>5</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScoreEveryActivity</key>
+    <value>false</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mx53nejl-eubczvnfr</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Su Ayuntamiento</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Su Ayuntamiento</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Su Ayuntamiento</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Su Ayuntamiento</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx53nejl-eubczvnfr</odePageId>
+      <odeBlockId>block-mx7tjj69-x68ns5mtd</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>think</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx53nejl-eubczvnfr</odePageId>
+          <odeBlockId>block-mx7tjj69-x68ns5mtd</odeBlockId>
+          <odeIdeviceId>idevice-1796318310608-rm46xxrya</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: left;"><img src="{{context_path}}/content/resources/Cañaílla sonriente dando la bienvenida.png" width="402" height="322" alt="cañailla" />  ¡Hola muy buenas! Me gustaría contaros una cosa sobre la Real Isla de León (más conocida como San Fernando). ¿Os animais a aventuraros en una historia super interesante? Pues acompañarme.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796318310608-rm46xxrya","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: left;\"><img src=\"{{context_path}}/content/resources/Cañaílla sonriente dando la bienvenida.png\" width=\"402\" height=\"322\" alt=\"cañailla\" />  ¡Hola muy buenas! Me gustaría contaros una cosa sobre la Real Isla de León (más conocida como San Fernando). ¿Os animais a aventuraros en una historia super interesante? Pues acompañarme.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mx53nejl-eubczvnfr</odePageId>
+      <odeBlockId>block-mx53nk3u-ywv7e9xnk</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName>gallery</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx53nejl-eubczvnfr</odePageId>
+          <odeBlockId>block-mx53nk3u-ywv7e9xnk</odeBlockId>
+          <odeIdeviceId>idevice-1796153896072-hsv8uy835</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1796153896072-hsv8uy835" title="" href="{{context_path}}/content/resources/ayuntamiento-y-plaza-del-rey-San-Fernando.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/ayuntamiento-y-plaza-del-rey-San-Fernando.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div><div id="imageContainer_1" class="imageContainer"> <a idevice-id="idevice-1796153896072-hsv8uy835" title="" href="{{context_path}}/content/resources/vista-plaza-del-rey-desde-azotea-de-el-ayuntamiento-de-san-fernando.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/vista-plaza-del-rey-desde-azotea-de-el-ayuntamiento-de-san-fernando.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796153896072-hsv8uy835","img_0":{"img":"{{context_path}}/content/resources/ayuntamiento-y-plaza-del-rey-San-Fernando.jpg","thumbnail":"{{context_path}}/content/resources/ayuntamiento-y-plaza-del-rey-San-Fernando.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""},"img_1":{"img":"{{context_path}}/content/resources/vista-plaza-del-rey-desde-azotea-de-el-ayuntamiento-de-san-fernando.jpg","thumbnail":"{{context_path}}/content/resources/vista-plaza-del-rey-desde-azotea-de-el-ayuntamiento-de-san-fernando.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mx53nejl-eubczvnfr</odePageId>
+      <odeBlockId>block-mx53pa8v-r8mqd8j6b</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>info</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx53nejl-eubczvnfr</odePageId>
+          <odeBlockId>block-mx53pa8v-r8mqd8j6b</odeBlockId>
+          <odeIdeviceId>idevice-1796153976606-0ophomw8u</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Edificio del Ayuntamiento de San Fernando. Todo un símbolo de la ciudad, está considerado como el más grande de Andalucía y el tercero de España.</p>
+<p><br />La falta de liquidez económica, La Guerra de la Independencia, y diversas vicisitudes, retrasaron la duración de las obras a 111 años.</p>
+<p>Dice Monfort en su libro sobre la construcción del Ayuntamiento:</p>
+<p>«Se sube al piso principal por una gran escalera de anchos escalones de mármol blanco de Carraca. Barandar también de mármol ceniciento empotrados en dos bonitos pedestales que deben sostener estatuas”.</p>
+<p></p>
+<p>La actual Plaza de España se encuentra ubicada en el centro de la ciudad. A pesar de los distintos nombres por la que se le ha denominado en el «nomenclátor oficial», se le sigue denominando como «La Plaza del Rey”.</p>
+<p><br />A raíz de la Promulgación de la Constitución de 1812, a las principales plazas de las ciudades de España, se les denominó oficialmente, «Plaza de la Constitución«. La de la Isla posteriormente «Plaza de la República», de Alfonso XII; y durante la II República, se nombró con el nombre de Plaza del Capitán Galán. Militar isleño que participó en el levantamiento de Jaca.</p>
+<p><br />En la finalización de la década de los 30, Plaza de España, y en la actualidad Plaza del Rey.</p>
+<p></p>
+<p>Desde la azotea del Ayuntamiento, a una altura de 22 metros, se contempla esta bonita panorámica del caño de Sancti Petri y zonas inundables.<br />Hoy en día, debido a las edificaciones construidas en la zona oeste, no se aprecia la Bahía de Cádiz. Por el Norte, continúa viéndose el Panteón de Marinos Ilustres. Por el Este, la parte más baja de La Isla aún se aprecian las azoteas de las casas isleñas.</p>
+<p></p>
+<p>El escudo es el que en la actualidad decora y remata la fachada principal del Ayuntamiento.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796153976606-0ophomw8u","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Edificio del Ayuntamiento de San Fernando. Todo un símbolo de la ciudad, está considerado como el más grande de Andalucía y el tercero de España.</p>\n<p><br />La falta de liquidez económica, La Guerra de la Independencia, y diversas vicisitudes, retrasaron la duración de las obras a 111 años.</p>\n<p>Dice Monfort en su libro sobre la construcción del Ayuntamiento:</p>\n<p>«Se sube al piso principal por una gran escalera de anchos escalones de mármol blanco de Carraca. Barandar también de mármol ceniciento empotrados en dos bonitos pedestales que deben sostener estatuas”.</p>\n<p></p>\n<p>La actual Plaza de España se encuentra ubicada en el centro de la ciudad. A pesar de los distintos nombres por la que se le ha denominado en el «nomenclátor oficial», se le sigue denominando como «La Plaza del Rey”.</p>\n<p><br />A raíz de la Promulgación de la Constitución de 1812, a las principales plazas de las ciudades de España, se les denominó oficialmente, «Plaza de la Constitución«. La de la Isla posteriormente «Plaza de la República», de Alfonso XII; y durante la II República, se nombró con el nombre de Plaza del Capitán Galán. Militar isleño que participó en el levantamiento de Jaca.</p>\n<p><br />En la finalización de la década de los 30, Plaza de España, y en la actualidad Plaza del Rey.</p>\n<p></p>\n<p>Desde la azotea del Ayuntamiento, a una altura de 22 metros, se contempla esta bonita panorámica del caño de Sancti Petri y zonas inundables.<br />Hoy en día, debido a las edificaciones construidas en la zona oeste, no se aprecia la Bahía de Cádiz. Por el Norte, continúa viéndose el Panteón de Marinos Ilustres. Por el Este, la parte más baja de La Isla aún se aprecian las azoteas de las casas isleñas.</p>\n<p></p>\n<p>El escudo es el que en la actualidad decora y remata la fachada principal del Ayuntamiento.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx53veze-b7biekkkk</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Su Escudo</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Su Escudo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Su Escudo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx53veze-b7biekkkk</odePageId>
+      <odeBlockId>block-mx53vi8p-toql1cypt</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName>gallery</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx53veze-b7biekkkk</odePageId>
+          <odeBlockId>block-mx53vi8p-toql1cypt</odeBlockId>
+          <odeIdeviceId>idevice-1796154266904-7qa17j6o8</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1796154266904-7qa17j6o8" title="" href="{{context_path}}/content/resources/Escudo_de_San_Fernando_(Cádiz).svg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Escudo_de_San_Fernando_(Cádiz).svg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div><div id="imageContainer_1" class="imageContainer"> <a idevice-id="idevice-1796154266904-7qa17j6o8" title="" href="{{context_path}}/content/resources/Escudo_san_fdo.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Escudo_san_fdo.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796154266904-7qa17j6o8","img_1":{"img":"{{context_path}}/content/resources/Escudo_de_San_Fernando_(Cádiz).svg","thumbnail":"{{context_path}}/content/resources/Escudo_de_San_Fernando_(Cádiz).svg","title":"","linktitle":"","author":"","linkauthor":"","license":""},"img_0":{"img":"{{context_path}}/content/resources/Escudo_san_fdo.jpg","thumbnail":"{{context_path}}/content/resources/Escudo_san_fdo.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mx53veze-b7biekkkk</odePageId>
+      <odeBlockId>block-mx53yf8k-5pmr5kcwf</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>info</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx53veze-b7biekkkk</odePageId>
+          <odeBlockId>block-mx53yf8k-5pmr5kcwf</odeBlockId>
+          <odeIdeviceId>idevice-1796154402980-4l923snk2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El escudo de la localidad gaditana de San Fernando fue diseñado originariamente por Gregorio Rodríguez Polo, rey de armas de Cádiz, de acuerdo con las leyes del blasón, aunque posteriormente sufrió modificaciones hasta quedar como es en la actualidad.<br /></p>
+<p>- Elementos:<br /></p>
+<p>Los elementos que aparecen en el escudo de San Fernando son:</p>
+<p>1. El Puente Zuazo: representa el origen de la ciudad y la histórica entrada a la misma.<br />2. El Caño de Sancti Petri: representado mediante olas bajo el puente, simboliza la muralla natural del municipio.<br />3. Las Columnas de Hércules: representa la conquista legendaria de Gades por parte de Hércules. Uniendo ambas columnas aparece una cinta con la inscripción "Unión y Fuerza 1810-1820". Fechas que recuerdan la constitución por primera vez de las Cortes Generales y Extraordinarias de España en plena invasión del ejército napoleónico en San Fernando en 1810. Y el juramento de Fernando VII a la Constitución Española de 1812 el 10 de marzo de 1820. 4.Colgando del lema, aparece una llave que simboliza la inexpugnabilidad de la ciudad.<br />5. El ojo que todo lo ve: expresa vigilancia permanente<br />6. La Llave: su posición horizontal refleja la inexpugnabilidad de la ciudad que no cae ante sus oponentes.<br />7. El Sol Naciente: representa la esperanza del pueblo en los ideales de libertad.<br />8. El ancla: representa la vinculación de la ciudad al mar y a la Armada<br />9. Nuevos elementos tras el Bicentenario<br />10. Por la conmemoración del Bicentenario de las Cortes en el año 2010 se le otorgan a la ciudad y se añaden al escudo los títulos de Muy Leal y Constitucional, Invicta, Heroica, Americanista y Parlamentaria Ciudad de San Fernando.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796154402980-4l923snk2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El escudo de la localidad gaditana de San Fernando fue diseñado originariamente por Gregorio Rodríguez Polo, rey de armas de Cádiz, de acuerdo con las leyes del blasón, aunque posteriormente sufrió modificaciones hasta quedar como es en la actualidad.<br /></p>\n<p>- Elementos:<br /></p>\n<p>Los elementos que aparecen en el escudo de San Fernando son:</p>\n<p>1. El Puente Zuazo: representa el origen de la ciudad y la histórica entrada a la misma.<br />2. El Caño de Sancti Petri: representado mediante olas bajo el puente, simboliza la muralla natural del municipio.<br />3. Las Columnas de Hércules: representa la conquista legendaria de Gades por parte de Hércules. Uniendo ambas columnas aparece una cinta con la inscripción \"Unión y Fuerza 1810-1820\". Fechas que recuerdan la constitución por primera vez de las Cortes Generales y Extraordinarias de España en plena invasión del ejército napoleónico en San Fernando en 1810. Y el juramento de Fernando VII a la Constitución Española de 1812 el 10 de marzo de 1820. 4.Colgando del lema, aparece una llave que simboliza la inexpugnabilidad de la ciudad.<br />5. El ojo que todo lo ve: expresa vigilancia permanente<br />6. La Llave: su posición horizontal refleja la inexpugnabilidad de la ciudad que no cae ante sus oponentes.<br />7. El Sol Naciente: representa la esperanza del pueblo en los ideales de libertad.<br />8. El ancla: representa la vinculación de la ciudad al mar y a la Armada<br />9. Nuevos elementos tras el Bicentenario<br />10. Por la conmemoración del Bicentenario de las Cortes en el año 2010 se le otorgan a la ciudad y se añaden al escudo los títulos de Muy Leal y Constitucional, Invicta, Heroica, Americanista y Parlamentaria Ciudad de San Fernando.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx540xic-693xb2aby</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Su Semana Santa</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Su Semana Santa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Su Semana Santa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx540xic-693xb2aby</odePageId>
+      <odeBlockId>block-mx5410md-qlzcqu1lq</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName>gallery</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx540xic-693xb2aby</odePageId>
+          <odeBlockId>block-mx5410md-qlzcqu1lq</odeBlockId>
+          <odeIdeviceId>idevice-1796154524004-2lrxpzn9t</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1796154524004-2lrxpzn9t" title="" href="{{context_path}}/content/resources/Captura de pantalla_11-9-2026_102850_www.instagram.com.jpeg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Captura de pantalla_11-9-2026_102850_www.instagram.com.jpeg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div><div id="imageContainer_1" class="imageContainer"> <a idevice-id="idevice-1796154524004-2lrxpzn9t" title="" href="{{context_path}}/content/resources/Captura de pantalla_5-8-2026_131544_www.facebook.com.jpeg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Captura de pantalla_5-8-2026_131544_www.facebook.com.jpeg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div><div id="imageContainer_2" class="imageContainer"> <a idevice-id="idevice-1796154524004-2lrxpzn9t" title="" href="{{context_path}}/content/resources/611071652_1339548081540126_9158585941390543915_n.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/611071652_1339548081540126_9158585941390543915_n.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div><div id="imageContainer_3" class="imageContainer"> <a idevice-id="idevice-1796154524004-2lrxpzn9t" title="" href="{{context_path}}/content/resources/maxresdefault.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/maxresdefault.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div><div id="imageContainer_4" class="imageContainer"> <a idevice-id="idevice-1796154524004-2lrxpzn9t" title="" href="{{context_path}}/content/resources/652910217_18567751594017778_7983290666484653990_n (1).jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/652910217_18567751594017778_7983290666484653990_n (1).jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796154524004-2lrxpzn9t","img_0":{"img":"{{context_path}}/content/resources/Captura de pantalla_11-9-2026_102850_www.instagram.com.jpeg","thumbnail":"{{context_path}}/content/resources/Captura de pantalla_11-9-2026_102850_www.instagram.com.jpeg","title":"","linktitle":"","author":"","linkauthor":"","license":""},"img_1":{"img":"{{context_path}}/content/resources/Captura de pantalla_5-8-2026_131544_www.facebook.com.jpeg","thumbnail":"{{context_path}}/content/resources/Captura de pantalla_5-8-2026_131544_www.facebook.com.jpeg","title":"","linktitle":"","author":"","linkauthor":"","license":""},"img_2":{"img":"{{context_path}}/content/resources/611071652_1339548081540126_9158585941390543915_n.jpg","thumbnail":"{{context_path}}/content/resources/611071652_1339548081540126_9158585941390543915_n.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""},"img_3":{"img":"{{context_path}}/content/resources/maxresdefault.jpg","thumbnail":"{{context_path}}/content/resources/maxresdefault.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""},"img_4":{"img":"{{context_path}}/content/resources/652910217_18567751594017778_7983290666484653990_n (1).jpg","thumbnail":"{{context_path}}/content/resources/652910217_18567751594017778_7983290666484653990_n (1).jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mx540xic-693xb2aby</odePageId>
+      <odeBlockId>block-mx543kjl-kyo70w3t5</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>mi-align_flex_center</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx540xic-693xb2aby</odePageId>
+          <odeBlockId>block-mx543kjl-kyo70w3t5</odeBlockId>
+          <odeIdeviceId>idevice-1796154643137-uorp8x28r</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Características de la Semana Santa de San Fernando</strong><br /></p>
+<p>La Semana Santa es una celebración religiosa que celebra principalmente la Iglesia Católica y que conmemora la muerte y resurrección de Jesús.</p>
+<p>Aquí hay algunas de las características más comunes de la Semana Santa:</p>
+<p><strong>Procesiones</strong>: Una de las características más importantes de la Semana Santa son las procesiones, en las que se muestran imágenes sobre pasos representando los «Misterios de la Pasión y Resurrección de Jesús». Desfiles procesionales acompañados de música y cantos religiosos y hermanos penitentes con túnicas y capirotes bajo capuchas.<br /></p>
+<p><strong>Vía Crucis:</strong> Otra de las características importante de la Semana Santa de San Fernando son los Vía Crucis, recreando los últimos momentos de Jesús hacia el lugar de su Crucifixión, normalmente por los barrios de la filegresía sobre parihuelas y lectura de las estaciones de Vía Crucis.<br /></p>
+<p><strong>Música religiosa:</strong> La música religiosa es un elemento clave de la Semana Santa. Durante el itinerario de las procesiones interpretan marchas de las conocidas como de Semana Santa. El carácter de la procesión y el gusto de la hermandad determina el tipo de marchas que sonará durante el recorrido, incluso lugares especiales.<br /></p>
+<p><strong>Penitencia y reflexión:</strong> La Semana Santa es un tiempo de penitencia y reflexión. Muchos creyentes esta época hacen examen de conciencia saliendo de penitencia con o sin túnica de su hermandad.<br /></p>
+<p><strong>Particularidades de la Semana Santa de San Fernando.</strong><br /></p>
+<p>El estilo propio de portar los pasos en La Isla de San Fernando es único en la bahía de Cádiz y Andalucía. Los cargadores, que no costaleros, heredaron de sus antepasados la manera de mecer la sanda (paso), es el conocido como estilo Isleño de carga que se puede definir como andar «corto y a las bandas».</p>
+<p>En las procesiones suelen salir dos pasos. El primero de Cristo (misterio) y segundo con la advocación de la Virgen María, salvo algunas hermandades que solo portan un solo misterio o su titular Mariana.</p>
+<p>El orden del cortejo procesional suele componerse en su inicio con la cruz de guía, desfilando varias secciones de penitentes hasta el paso de Misterio que acompañada de banda de música o agrupación musical marca el paso a llevar los cargadores; de nuevo varias secciones de penitentes que preceden a la Virgen en paso de palio y su correspondiente, banda de música.</p>
+<p><strong>El exorno floral de los palios y misterios, por su elevado valor artístico.</strong></p>
+<p>Es típico en San Fernando degustar los roscos de semana santa, un dulce muy rico que elaboran los cañaillas y que se pueden adquirir en cualquier pastelería o confitería de la Isla y degustarlos incluso viendo las procesiones de semana santa.</p>
+<p>Los carteles de la Semana Santa, editado por el ayuntamiento y consejo de hermandades. Actualmente se suman a la edición de cartelería tanto las propias hermandades como algunos comercios o entidades.</p>
+<p> <br /></p>
+<p><strong>Historias de las Hermandades y procesiones de San Fernando</strong><br /></p>
+<p>Las hermandades y procesiones de la Semana Santa son muy antiguas y tienen algunas más de 250 años de tradición, obteniendo sus fundaciones en el siglo XVII, procesionando en la antigua villa de la Real Isla de León (San Fernando desde 1813). Existen referencias a ellas y las puedes leer en el artículo antecedentes de Jesús Nazareno.</p>
+<p>La más antigua de todas las que hoy procesionan es la Hermandad de la Soledad, Servitas y luego la del Nazareno. Para conocer mejor estos datos pasamos enlace al artículo de Las primeras hermandades en la Isla.</p>
+<p> </p>
+<p><strong>¿Cuántas procesiones salen en la Semana Santa de San Fernando?</strong><br /></p>
+<p>Actualmente son 22 procesiones las que desfilan (término militar usado en San Fernando para definir el itinerario).</p>
+<p> </p>
+<p>Cada hermandad o cofradía realiza una sola salida procesional durante la Semana de Pasión. Cada una de ellas elaboran sus itinerarios desde sus iglesias hasta alcanzar la carrera oficial y comenzar su camino de vuelta. Las recomendaciones para ver las procesiones es normalmente en sus propios barrios, excepto Borriquita y Caridad que se aconseja en el barrio de las Siete Revueltas, y Nazareno en varios sitios.</p>
+<p> </p>
+<p>La Semana Santa de San Fernando está considerada la más importante de Andalucía junto a la de Sevilla y es patrimonio material de la humanidad.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796154643137-uorp8x28r","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Características de la Semana Santa de San Fernando</strong><br /></p>\n<p>La Semana Santa es una celebración religiosa que celebra principalmente la Iglesia Católica y que conmemora la muerte y resurrección de Jesús.</p>\n<p>Aquí hay algunas de las características más comunes de la Semana Santa:</p>\n<p><strong>Procesiones</strong>: Una de las características más importantes de la Semana Santa son las procesiones, en las que se muestran imágenes sobre pasos representando los «Misterios de la Pasión y Resurrección de Jesús». Desfiles procesionales acompañados de música y cantos religiosos y hermanos penitentes con túnicas y capirotes bajo capuchas.<br /></p>\n<p><strong>Vía Crucis:</strong> Otra de las características importante de la Semana Santa de San Fernando son los Vía Crucis, recreando los últimos momentos de Jesús hacia el lugar de su Crucifixión, normalmente por los barrios de la filegresía sobre parihuelas y lectura de las estaciones de Vía Crucis.<br /></p>\n<p><strong>Música religiosa:</strong> La música religiosa es un elemento clave de la Semana Santa. Durante el itinerario de las procesiones interpretan marchas de las conocidas como de Semana Santa. El carácter de la procesión y el gusto de la hermandad determina el tipo de marchas que sonará durante el recorrido, incluso lugares especiales.<br /></p>\n<p><strong>Penitencia y reflexión:</strong> La Semana Santa es un tiempo de penitencia y reflexión. Muchos creyentes esta época hacen examen de conciencia saliendo de penitencia con o sin túnica de su hermandad.<br /></p>\n<p><strong>Particularidades de la Semana Santa de San Fernando.</strong><br /></p>\n<p>El estilo propio de portar los pasos en La Isla de San Fernando es único en la bahía de Cádiz y Andalucía. Los cargadores, que no costaleros, heredaron de sus antepasados la manera de mecer la sanda (paso), es el conocido como estilo Isleño de carga que se puede definir como andar «corto y a las bandas».</p>\n<p>En las procesiones suelen salir dos pasos. El primero de Cristo (misterio) y segundo con la advocación de la Virgen María, salvo algunas hermandades que solo portan un solo misterio o su titular Mariana.</p>\n<p>El orden del cortejo procesional suele componerse en su inicio con la cruz de guía, desfilando varias secciones de penitentes hasta el paso de Misterio que acompañada de banda de música o agrupación musical marca el paso a llevar los cargadores; de nuevo varias secciones de penitentes que preceden a la Virgen en paso de palio y su correspondiente, banda de música.</p>\n<p><strong>El exorno floral de los palios y misterios, por su elevado valor artístico.</strong></p>\n<p>Es típico en San Fernando degustar los roscos de semana santa, un dulce muy rico que elaboran los cañaillas y que se pueden adquirir en cualquier pastelería o confitería de la Isla y degustarlos incluso viendo las procesiones de semana santa.</p>\n<p>Los carteles de la Semana Santa, editado por el ayuntamiento y consejo de hermandades. Actualmente se suman a la edición de cartelería tanto las propias hermandades como algunos comercios o entidades.</p>\n<p> <br /></p>\n<p><strong>Historias de las Hermandades y procesiones de San Fernando</strong><br /></p>\n<p>Las hermandades y procesiones de la Semana Santa son muy antiguas y tienen algunas más de 250 años de tradición, obteniendo sus fundaciones en el siglo XVII, procesionando en la antigua villa de la Real Isla de León (San Fernando desde 1813). Existen referencias a ellas y las puedes leer en el artículo antecedentes de Jesús Nazareno.</p>\n<p>La más antigua de todas las que hoy procesionan es la Hermandad de la Soledad, Servitas y luego la del Nazareno. Para conocer mejor estos datos pasamos enlace al artículo de Las primeras hermandades en la Isla.</p>\n<p> </p>\n<p><strong>¿Cuántas procesiones salen en la Semana Santa de San Fernando?</strong><br /></p>\n<p>Actualmente son 22 procesiones las que desfilan (término militar usado en San Fernando para definir el itinerario).</p>\n<p> </p>\n<p>Cada hermandad o cofradía realiza una sola salida procesional durante la Semana de Pasión. Cada una de ellas elaboran sus itinerarios desde sus iglesias hasta alcanzar la carrera oficial y comenzar su camino de vuelta. Las recomendaciones para ver las procesiones es normalmente en sus propios barrios, excepto Borriquita y Caridad que se aconseja en el barrio de las Siete Revueltas, y Nazareno en varios sitios.</p>\n<p> </p>\n<p>La Semana Santa de San Fernando está considerada la más importante de Andalucía junto a la de Sevilla y es patrimonio material de la humanidad.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mx540xic-693xb2aby</odePageId>
+      <odeBlockId>block-mx54cu42-panynvfyb</odeBlockId>
+      <blockName>Rosco</blockName>
+      <iconName>mi-chess_queen</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx540xic-693xb2aby</odePageId>
+          <odeBlockId>block-mx54cu42-panynvfyb</odeBlockId>
+          <odeIdeviceId>idevice-1796155075442-79qwbo0js</odeIdeviceId>
+          <odeIdeviceTypeName>az-quiz-game</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="rosco-IDevice"><div class="game-evaluation-ids js-hidden" data-id="idevice-1796155075442-79qwbo0js" data-evaluationb="false" data-evaluationid="ac8934e1-7b9a-482c-a2a1-a963f6e28dcc"></div><div class="rosco-version js-hidden">2</div><div class="rosco-instructions"><p>Observa las letras, identifica y rellena las palabras que faltan.</p></div><div class="rosco-DataGame js-hidden">%E9%B0%E6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%C0%FD%E1%F1%FD%B0%BE%B0%FB%FC%E1%E6%E0%E7%F1%E6%FB%FD%FC%E1%B0%A8%B0%AE%E2%AC%DD%F0%E1%F7%E0%E4%F3%B2%FE%F3%E1%B2%FE%F7%E6%E0%F3%E1%BE%B2%FB%F6%F7%FC%E6%FB%F4%FB%F1%F3%B2%EB%B2%E0%F7%FE%FE%F7%FC%F3%B2%FE%F3%E1%B2%E2%F3%FE%F3%F0%E0%F3%E1%B2%E3%E7%F7%B2%F4%F3%FE%E6%F3%FC%BC%AE%BD%E2%AC%B0%BE%B0%E6%FB%FF%F7%C1%FA%FD%E5%C1%FD%FE%E7%E6%FB%FD%FC%B0%A8%AB%BE%B0%F6%E7%E0%F3%E6%FB%FD%FC%D5%F3%FF%F7%B0%A8%A1%A1%A7%BE%B0%FC%E7%FF%F0%F7%E0%C6%E7%E0%FC%E1%B0%A8%A3%BE%B0%E1%FA%FD%E5%C1%FD%FE%E7%E6%FB%FD%FC%B0%A8%E6%E0%E7%F7%BE%B0%E1%FA%FD%E5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%FB%E6%FB%FC%F7%E0%F3%E0%EB%B0%A8%E9%B0%E1%FA%FD%E5%D1%FE%E7%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FE%E7%F7%D5%F3%FF%F7%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%D1%FE%E7%F7%B0%A8%A6%A2%BE%B0%E1%FA%FD%E5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%BE%B0%FF%F7%E1%E1%F3%F5%F7%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%EF%BE%B0%E5%FD%E0%F6%E1%D5%F3%FF%F7%B0%A8%C9%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D3%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%D3%F5%E0%E7%E2%F3%F1%FBa%FC%B2%DF%E7%E1%FB%F1%F3%FE%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%DC%FD%FF%F0%E0%F7%B2%E7%E6%FB%FE%FB%E8%F3%F6%FD%B2%E2%F3%E0%F3%B2%FE%FD%E1%B2%F5%E0%E7%E2%FD%E1%B2%FF%E7%E1%FB%F1%F3%FE%F7%E1%B2%E3%E7%F7%B2%F3%F1%FD%FF%E2%F3c%F3%FC%B2%F3%FE%B2%FF%FB%E1%E6%F7%E0%FB%FD%B2%F6%F7%B2%D1%E0%FB%E1%E6%FD%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D0%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%D0%FD%E0%E0%FB%E3%E7%FB%E6%F3%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%DC%FD%FF%F0%E0%F7%B2%F3%E6%E0%FB%F0%E7%FB%F6%FD%B2%F3%B2%FE%F3%B2%FA%F7%E0%FF%F3%FC%F6%F3%F6%B2%E3%E7%F7%B2%FB%FC%F1%FE%E7%EB%F7%B2%F7%FC%B2%E1%E7%B2%FF%FB%E1%E6%F7%E0%FB%FD%B2%F3%B2%F7%E1%E6%F7%B2%F3%FC%FB%FF%F3%FE%B2%F1%E7%F3%F6%E0h%E2%F7%F6%FD%B2%F1%FD%FF%FD%B2%E6%E0%F3%FC%E1%E2%FD%E0%E6%F7%B2%F6%F7%B2%F1%E0%FB%E1%E6%FD%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D1%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%D1%F3%E1%F3%B2%F6%F7%B2%FA%F7%E0%FF%F3%FC%F6%F3%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%DC%FD%FF%F0%E0%F7%B2%F3%FE%B2%FE%E7%F5%F3%E0%B2%F6%F7%B2%E0%F7%F1%FD%F5%FB%F6%F3%B2%F6%F7%B2%E2%F3%E2%F7%FE%F7%E6%F3%E1%B2%F6%F7%B2%E1%FB%E6%FB%FD%B2%EB%B2%F6%FD%FC%F6%F7%B2%F6%F7%B2%E4%F7%E8%B2%F7%FC%B2%F1%E7%F3%FC%F6%FD%B2%E1%F7%B2%F7%FC%F1%E7%F7%FC%E6%E0%F3%FC%B2%FE%FD%E1%B2%E2%F3%E1%FD%E1%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D6%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%D6%FD%FF%FB%FC%F5%FD%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%D6%7F%F3%B2%E3%E7%F7%B2%F3%F0%E0%F7%B2%FE%F3%B2%E1%F7%FF%F3%FC%F3%B2%F6%F7%B2%E2%F3%E1%FBa%FC%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D7%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%D7%F1%F1%F7%BF%FA%FD%FF%FD%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%DA%F7%E0%FF%F3%FC%F6%F3%F6%B2%E3%E7%F7%B2%E1%F3%FE%F7%B2%F7%FE%B2%FE%E7%FC%F7%E1%B2%E1%F3%FC%E6%FD%B2%EB%B2%E2%FD%E0%E6%F3%FC%B2%E6h%FC%FB%F1%F3%B2%F0%FE%F3%FC%F1%F3%B2%EB%B2%F1%F3%E2%F3%B2%E0%FD%F8%F3%B2%EB%B2%F7%FC%B2%FE%FD%E1%B2%F3%F1%FD%FF%E2%F3c%F3%FC%E6%F7%E1%B2%F6%F7%B2%FE%F3%B2%C1%F3%FE%E7%F6%BE%B2%F1%F3%FF%F0%FB%F3%B2%FE%F3%B2%F1%F3%E2%F3%B2%E2%FD%E0%B2%E7%FC%B2%F6%F7%FE%F3%FC%E6%F3%FE%B2%F3%E8%E7%FE%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D4%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%D4%F3%E0%FD%FE%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%D3%E6%E0%FB%F0%E7%E6%FD%B2%F6%F7%B2%FF%F7%E6%F3%FE%B2%E3%E7%F7%B2%F3%F5%E7%F3%E0%F6%F3%B2%E7%FC%F3%B2%E4%F7%FE%F3%B2%F7%FC%E6%E0%F7%B2%F1%E0%E1%FB%E6%F3%FE%F7%E1%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D5%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%D5%E7%F3%E0%F6%F3%B2%F0%E0%FB%E1%F3%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%D3%E6%E0%FB%F0%E7%E6%FD%B2%E3%E7%F7%B2%F1%FD%FC%E1%FB%E1%E6%F7%B2%F7%FC%B2%E7%FC%F3%B2%F1%F3%FF%E2%F3%FC%F3%B2%F6%F7%B2%F1%E0%FB%E1%E6%F3%FE%B2%F1%FD%FC%B2%E7%FC%F3%B2%E4%F7%FE%F3%B2%EB%B2%E7%FC%B2%E2%F3%FE%FD%B2%F6%F7%B2%FF%F7%E6%F3%FE%B2%FD%B2%F3%B2%E4%F7%F1%F7%E1%B2%F6%F7%B2%FF%F7%F3%F6%F7%E0%F3%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%DA%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%DA%E7%FF%FB%FE%F6%F3%F6%B2%EB%B2%E2%F3%F1%FB%F7%FC%F1%FB%F3%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%DA%F7%E0%FF%F3%FC%F6%F3%F6%B2%F6%F7%FE%B2%F6%FD%FF%FB%FC%F5%FD%B2%F6%F7%B2%C0%F3%FF%FD%E1%B2%E3%E7%F7%B2%E4%FB%E1%E6%F7%B2%E6h%FC%FB%F1%F3%B2%F3%E8%E7%FE%B2%EB%B2%F1%F3%E2%F3%B2%F3%E8%E7%FE%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%DB%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%DB%FF%F3%F5%FB%FC%F7%E0%FD%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%DC%FD%FF%F0%E0%F7%B2%F6%F7%FE%B2%E6%E0%F3%F0%F3%F8%F3%F6%FD%E0%B2%F7%FC%F1%F3%E0%F5%F3%F6%FD%B2%F6%F7%B2%E0%F7%F3%FE%FB%E8%F3%E0%B2%FB%FF%F3%F5%F7%FC%F7%E1%B2%F6%F7%B2%F1%E0%FB%E1%E6%FD%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D8%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%D8%F7%E1h%E1%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%DC%FD%FF%F0%E0%F7%B2%F6%F7%FE%B2%FA%FB%F8%FD%B2%F6%F7%B2%D6%FB%FD%E1%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D9%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%DE%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%DB%E1%FE%F3%B2%C2%F3%E1%FBa%FC%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%C2%E0%FD%F5%E0%F3%FF%F3%B2%F7%FC%F1%F3%E0%F5%F3%F6%FD%B2%F6%F7%B2%E0%F7%E6%E0%F3%FC%E1%FF%FB%E6%FB%E0%B2%FC%E7%F7%E1%E6%E0%F3%B2%E1%F7%FF%F3%FC%F3%B2%E1%F3%FC%E6%F3%B0%BE%B0%E6%EB%E2%F7%B0%A8%A3%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%DF%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%DF%F3%FC%FD%FE%FD%B2%F0%FB%F5%FD%E6%F7%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%D7%FE%B2%FF%F7%F8%FD%E0%B2%F1%F3%E2%F3%E6%F3%E8%B2%F6%F7%B2%FE%F3%B2%FA%F7%E0%FF%F3%FC%F6%F3%F6%B2%F6%F7%FE%B2%FC%F3%E8%F3%E0%F7%FC%FD%BE%B2%FA%FB%E1%E6%FD%E0%FB%F3%B2%F6%F7%B2%FE%F3%B2%FB%E1%FE%F3%BC%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%DC%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%DC%F3%E8%F3%E0%F7%FC%FD%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%DA%F7%E0%FF%F3%FC%F6%F3%F6%B2%FFs%E1%B2%E4%F7%FC%F7%E0%F3%F6%F3%B2%F6%F7%B2%FE%F3%B2%FB%E1%FE%F3%BE%B2%FFs%E1%B2%FB%FF%E2%FD%E0%E6%F3%FC%E6%F7%B2%EB%B2%E6%F7%FC%FB%F7%FC%F6%FD%B2%F1%FD%FF%FD%B2%E6%FB%E6%E7%FE%F3%E0%B2%F3%FE%B2%E0%F7%F5%FB%F6%FD%E0%B2%E2%F7%E0%E2%F7%E6%E7%FD%B2%F6%F7%B2%FE%F3%B2%FB%E1%FE%F3%BC%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0C%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A3%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%DD%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%DD%E0%F3%F1%FBa%FC%B2%F7%FC%B2%F7%FE%B2%FA%E7%F7%E0%E6%FD%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%DA%F7%E0%FF%F3%FC%F6%F3%F6%B2%F6%F7%FE%B2%FF%F3%E0%E6%F7%E1%B2%E1%F3%FC%E6%FD%B2%E3%E7%F7%B2%E2%FD%E0%E6%F3%B2%F1%F3%E2%FB%E0%FD%E6%F7%E1%B2%E4%F7%E0%F6%F7%E1%B2%EB%B2%E6h%FC%FB%F1%F3%E1%B2%F0%FE%F3%FC%F1%F3%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C2%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%C2%F7%FC%FB%E6%F7%FC%E6%F7%E1%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%DC%FD%FF%F0%E0%F7%B2%F3%E6%E0%FB%F0%E7%FB%F6%FD%B2%F3%B2%FE%FD%E1%B2%FA%F7%E0%FF%F3%FC%FD%E1%B2%E3%E7%F7%B2%E2%F7%E0%E6%F7%FC%F7%F1%F7%FC%B2%F3%B2%E7%FC%F3%B2%FA%F7%E0%FF%F3%FC%F6%F3%F6%B2%EB%B2%F3%F1%FD%FF%E2%F3c%F3%FC%B2%F3%B2%FE%FD%E1%B2%E6%FB%E6%E7%FE%F3%E0%F7%E1%B2%E2%FD%E0%E6%F3%FC%F6%FD%B2%FE%F3%B2%E6h%FC%FB%F1%F3%B2%F6%F7%B2%FE%F3%B2%FF%FB%E1%FF%F3%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C3%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%D3%E0%F1%FA%FB%E4%FD%B2%C3%E7%FB%F8%F3%FC%FD%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%DC%FD%FF%F0%E0%F7%B2%F6%F7%B2%FE%F3%B2%E2%F3%F5%FB%FC%F3%B2%E3%E7%F7%B2%E0%F7%F1%FD%F5%F7%B2%E6%FD%F6%FD%B2%F3%F0%E1%FD%FE%E7%E6%F3%FF%F7%FC%E6%F7%B2%E6%FD%F6%FD%B2%E1%FD%F0%E0%F7%B2%FC%E7%F7%E1%E6%E0%F3%B2%E1%F7%FF%F3%FC%F3%B2%E1%F3%FC%E6%F3%B2%F6%F7%E1%F6%F7%B2%F3c%FD%E1%B2%FB%FC%FF%F7%FF%FD%E0%FB%F3%FE%F7%E1%B0%BE%B0%E6%EB%E2%F7%B0%A8%A3%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C0%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%C0%F7%E1%E7%F1%FB%E6%F3%F6%FD%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%DC%FD%FF%F0%E0%F7%B2%F6%F7%FE%B2%E6%FB%E6%E7%FE%F3%E0%B2%F6%F7%B2%FE%F3%B2%FA%F7%E0%FF%F3%FC%F6%F3%F6%B2%F6%F7%FE%B2%C0%F7%E1%E7%F1%FB%E6%F3%F6%FD%BE%B2%FA%F7%E0%FF%F3%FC%F6%F3%F6%B2%FFs%E1%B2%F3%FE%F7%F5%E0%F7%B2%EB%B2%F3%B2%E1%E7%B2%E4%F7%E8%B2%FB%FF%E2%FD%E0%E6%F3%FC%E6%F7%B2%F6%F7%B2%FE%F3%B2%E2%F3%E1%FBa%FC%B2%F6%F7%B2%F1%E0%FB%E1%E6%FD%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C1%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%C1%F3%F0%F3%F6%FD%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%C7%FC%FB%F1%FD%B2%F6%7F%F3%B2%F6%F7%B2%FE%F3%B2%E1%F7%FF%F3%FC%F3%B2%E1%F3%FC%E6%F3%B2%E3%E7%F7%B2%FC%FD%B2%E1%F3%FE%F7%FC%B2%E2%F3%E1%FD%E1%B2%F3%B2%FE%F3%B2%F1%F3%FE%FE%F7%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C6%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%C6%E0%F7%E1%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%DC%E7%FF%F7%E0a%B2%F6%F7%B2%F6%7F%F3%E1%B2%E3%E7%F7%B2%E2%F3%E1%F3%E0%FD%FC%B2%F6%F7%E1%F6%F7%B2%FE%F3%B2%FF%E7%F7%E0%E6%F7%B2%F6%F7%B2%D8%F7%E1h%E1%B2%FA%F3%E1%E6%F3%B2%E1%E7%B2%C0%F7%E1%E7%E0%E0%F7%F1%FBa%FC%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C7%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A3%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C4%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%C4%F7%FC%F7%E0%F3%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%DC%FD%FF%F0%E0%F7%B2%E3%E7%F7%B2%E1%F7%B2%FE%F7%B2%F6%F3%B2%F3%FE%B2%F1%FD%FE%FE%F3%E0%B2%F6%F7%B2%FC%E7%F6%FD%E1%B2%F1%FD%FE%FD%E0%F7%F3%F6%FD%E1%B2%F1%FD%FC%B2%FE%FD%E1%B2%F1%FD%FE%FD%E0%F7%E1%B2%F6%F7%B2%FE%F3%B2%FA%F7%E0%FF%F3%FC%F6%F3%F6%B2%EB%B2%F1%FD%FC%B2%E1%E7%B2%F7%E1%F1%E7%F6%FD%BC%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C5%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%CA%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%CB%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C8%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%CF%BE%B0%FB%E1%C1%F1%FD%E0%FF%B0%A8%A2%BE%B0%E6%F7%EA%E6%D0%E7%E6%E6%FD%FC%C1%F1%FD%E0%FF%B0%A8%B0%D5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%E0%F7%E2%F7%F3%E6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%E6%E0%E7%F7%BE%B0%E5%F7%FB%F5%FA%E6%F7%F6%B0%A8%A3%A2%A2%BE%B0%FE%F7%E6%E6%F7%E0%E1%B0%A8%B0%D3%D0%D1%D6%D7%D4%D5%DA%DB%D8%D9%DE%DF%DCC%DD%C2%C3%C0%C1%C6%C7%C4%C5%CA%CB%C8%B0%BE%B0%E6%F7%EA%E6%D3%F4%E6%F7%E0%B0%A8%B0%B7%A1%D1%E2%B7%A1%D7%D3%FC%FB%FF%FD%B7%A0%A3%B7%A0%A3%B7%A0%A3%B7%A0%A3%B7%A0%A3%B7%A1%D1%BD%E2%B7%A1%D7%B0%BE%B0%F1%F3%E1%F7%C1%F7%FC%E1%FB%E6%FB%E4%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%E4%F7%E0%E1%FB%FD%FC%B0%A8%A0%BE%B0%FF%FD%F6%F7%D0%FD%F3%E0%F6%B0%A8%F4%F3%FE%E1%F7%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%B0%A8%F4%F3%FE%E1%F7%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%DB%D6%B0%A8%B0%F3%F1%AA%AB%A1%A6%F7%A3%BF%A5%F0%AB%F3%BF%A6%AA%A0%F1%BF%F3%A0%F3%A3%BF%F3%AB%A4%A1%F4%A4%F7%A0%AA%F6%F1%F1%B0%BE%B0%E2%F3%E1%E1%C1%F1%FD%E0%F7%DF%FD%F6%F7%B0%A8%B0%F5%FE%FD%F0%F3%FE%B0%BE%B0%E2%F3%E1%E1%C1%F1%FD%E0%F7%D1%E7%E1%E6%FD%FF%B0%A8%A7%BE%B0%FB%F6%B0%A8%B0%FB%F6%F7%E4%FB%F1%F7%BF%A3%A5%AB%A4%A3%A7%A7%A2%A5%A7%A6%A6%A0%BF%A5%AB%E3%E5%F0%FD%A2%F8%E1%B0%BE%B0%FF%E1%F5%E1%B0%A8%E9%B0%FF%E1%F5%C0%F7%F3%F6%EB%B0%A8%B0-%C2%E0%F7%E2%F3%E0%F3%F6%FD%AD%B0%BE%B0%FF%E1%F5%C1%E6%F3%E0%E6%D5%F3%FF%F7%B0%A8%B0%C2%E7%FE%E1%F3%B2%F3%E3%E7%7F%B2%E2%F3%E0%F3%B2%F7%FF%E2%F7%E8%F3%E0%B0%BE%B0%FF%E1%F5%DA%F3%E2%E2%F7%FC%B0%A8%B0%C2%F3%E1%F3%E0%B0%BE%B0%FF%E1%F5%C0%F7%E2%FE%EB%B0%A8%B0%C0%F7%E1%E2%FD%FC%F6%F7%E0%B0%BE%B0%FF%E1%F5%C1%E7%F0%FF%FB%E6%B0%A8%B0%D7%FC%E4%FB%F3%E0%B0%BE%B0%FF%E1%F5%D7%FC%E6%F7%E0%D1%FD%F6%F7%B0%A8%B0%DB%FC%E6%E0%FD%F6%E7%F1%F7%B2%F7%FE%B2%F1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%D1%FD%F6%F7%B0%A8%B0%D7%FE%B2%F1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B2%FC%FD%B2%F7%E1%B2%F1%FD%E0%E0%F7%F1%E6%FD%B0%BE%B0%FF%E1%F5%D5%F3%FF%F7%DD%E4%F7%E0%B0%A8%B03%D4%FB%FC%B2%F6%F7%B2%FE%F3%B2%E2%F3%E0%E6%FB%F6%F3%B3%B0%BE%B0%FF%E1%F5%DC%F7%E5%C5%FD%E0%F6%B0%A8%B0%C2%F3%FE%F3%F0%E0%F3%B2%FC%E7%F7%E4%F3%B0%BE%B0%FF%E1%F5%C1%E6%F3%E0%E6%C5%FB%E6%FA%B0%A8%B0%D7%FF%E2%FB%F7%E8%F3%B2%E2%FD%E0%B2%B7%A3%B0%BE%B0%FF%E1%F5%D1%FD%FC%E6%F3%FB%FC%E6%B0%A8%B0%D1%FD%FC%E6%FB%F7%FC%F7%B2%FE%F3%B2%FE%F7%E6%E0%F3%B2%B7%A3%B0%BE%B0%FF%E1%F5%C2%F3%E1%E1%B0%A8%B0%C2%F3%E1%F3%E0%B2%F3%B2%FE%F3%B2%E1%FB%F5%E7%FB%F7%FC%E6%F7%B2%E2%F3%FE%F3%F0%E0%F3%B0%BE%B0%FF%E1%F5%DB%FC%F6%FB%F1%F3%E6%F7%C5%FD%E0%F6%B0%A8%B0%DB%FC%E6%E0%FD%F6%E7%F1%F7%B2%E7%FC%F3%B2%E2%F3%FE%F3%F0%E0%F3%B0%BE%B0%FF%E1%F5%D1%FE%E7%F7%B0%A8%B03%D5%F7%FC%FB%F3%FE%B3%B2%DE%F3%B2%E2%FB%E1%E6%F3%B2%F7%E1%A8%B0%BE%B0%FF%E1%F5%DC%F7%E5%D5%F3%FF%F7%B0%A8%B0%C2%E7%FE%E1%F3%B2%F3%E3%E7%7F%B2%E2%F3%E0%F3%B2%F7%FF%E2%F7%E8%F3%E0%B2%FD%E6%E0%F3%B2%E2%F3%E0%E6%FB%F6%F3%B0%BE%B0%FF%E1%F5%CB%FD%E7%DA%F3%E1%B0%A8%B0%C6%FB%F7%FC%F7%B2%B7%A3%B2%F3%F1%FB%F7%E0%E6%FD%E1%B2%EB%B2%B7%A0%B2%F4%F3%FE%FE%FD%E1%B0%BE%B0%FF%E1%F5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%D1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%D3%F5%F3%FB%FC%B0%A8%B0%D8%E7%F5%F3%E0%B2%FD%E6%E0%F3%B2%E4%F7%E8%B0%BE%B0%FF%E1%F5%C0%F7%E3%E7%FB%E0%F7%F6%D3%F1%F1%F7%E1%E1%D9%F7%EB%B0%A8%B0%D7%E1%B2%FC%F7%F1%F7%E1%F3%E0%FB%FD%B2%F7%FE%B2%F1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%DB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%DE%FD%FD%F9%FB%FC%F5%B0%A8%B0%DE%F3%B2%FB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%B2%E3%E7%F7%B2%F7%E1%E6%F3%F0%F3%B2%F0%E7%E1%F1%F3%FC%F6%FD%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%E6%F3%E0%E6%B0%A8%B0%C2%E7%FE%E1%F3%B2%F3%E3%E7%7F%B2%E2%F3%E0%F3%B2%F8%E7%F5%F3%E0%B0%BE%B0%FF%E1%F5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%B0%DF%FB%FC%FB%FF%FB%E8%F3%E0%B0%BE%B0%FF%E1%F5%DF%F3%EA%FB%FF%FB%E8%F7%B0%A8%B0%DF%F3%EA%FB%FF%FB%E8%F3%E0%B0%BE%B0%FF%E1%F5%DA%FB%E6%E1%B0%A8%B0%D3%F1%FB%F7%E0%E6%FD%E1%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%E1%B0%A8%B0%D7%E0%E0%FD%E0%F7%E1%B0%BE%B0%FF%E1%F5%C6%FB%FF%F7%B0%A8%B0%DE%7F%FF%FB%E6%F7%B2%F6%F7%B2%E6%FB%F7%FF%E2%FD%B2%BA%FF%FF%A8%E1%E1%BB%B0%BE%B0%FF%E1%F5%DD%FC%F7%C0%FD%E7%FC%F6%B0%A8%B0%C7%FC%F3%B2%E4%E7%F7%FE%E6%F3%B0%BE%B0%FF%E1%F5%C6%FD%E5%C0%FD%E7%FC%F6%E1%B0%A8%B0%D6%FD%E1%B2%E4%E7%F7%FE%E6%F3%E1%B0%BE%B0%FF%E1%F5%DB%FF%F3%F5%F7%B0%A8%B0%DB%FF%F3%F5%F7%FC%B0%BE%B0%FF%E1%F5%DC%FD%DB%FF%F3%F5%F7%B0%A8%B0%C1%FB%FC%B2%FB%FF%F3%F5%F7%FC%B0%BE%B0%FF%E1%F5%C5%E0%FD%E6%F7%B0%A8%B0%D7%E1%F1%E0%FB%F0%F7%B2%FE%F3%B2%E2%F3%FE%F3%F0%E0%F3%B2%F1%FD%E0%E0%F7%F1%E6%F3%B2%EB%B2%E2%E7%FE%E1%F3%B2%F7%FC%B2%C0%F7%E1%E2%FD%FC%F6%F7%E0%BC%B2%C1%FB%B2%F6%E7%F6%F3%E1%BE%B2%E2%E7%FE%E1%F3%B2%F7%FC%B2%C1%F7%F5%E7%FB%E0%BC%B0%BE%B0%FF%E1%F5%DC%FD%E6%DC%F7%E6%E5%FD%E0%F9%B0%A8%B0%D3%B2%F7%E1%E6%F7%B2%F8%E7%F7%F5%FD%B2%E1%FD%FE%FD%B2%E1%F7%B2%E2%E7%F7%F6%F7%B2%F8%E7%F5%F3%E0%B2%F1%FD%FC%B2%F1%FD%FC%F7%EA%FBa%FC%B2%F3%B2%FB%FC%E6%F7%E0%FC%F7%E6%BC%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F7%E1%B0%A8%B03%D1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%D7%EA%F1%F7%FE%F7%FC%E6%F7%B3%B2%EE%B23%D5%F7%FC%FB%F3%FE%B3%B2%EE%B23%DF%E7%EB%B2%F0%FB%F7%FC%B3%B2%EE%B23%C2%F7%E0%F4%F7%F1%E6%FD%B3%B0%BE%B0%FF%E1%F5%D4%F3%FB%FE%E7%E0%F7%E1%B0%A8%B03%DC%FD%B2%F7%E0%F3%B2%F7%E1%FD%B3%B2%EE%B23%DB%FC%F1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%DC%FD%B2%F7%E1%B2%F1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%DE%FD%B2%E1%F7%FC%E6%FB%FF%FD%E1%B3%B2%EE%B23%D7%E0%E0%FD%E0%B3%B0%BE%B0%FF%E1%F5%D7%FC%F6%D5%F3%FF%F7%C1%F1%FD%E0%F7%B0%A8%B0%D1%FD%FF%FB%F7%FC%F1%F7%B2%FE%F3%B2%E2%F3%E0%E6%FB%F6%F3%B2%F3%FC%E6%F7%E1%B2%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%BC%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%C1%F1%FD%E0%FF%B0%A8%B0%DE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%FC%FD%B2%E1%F7%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%E2%FD%E0%E3%E7%F7%B2%F7%E1%E6%F3%B2%E2s%F5%FB%FC%F3%B2%FC%FD%B2%F4%FD%E0%FF%F3%B2%E2%F3%E0%E6%F7%B2%B2%F6%F7%B2%E7%FC%B2%E2%F3%E3%E7%F7%E6%F7%B2%C1%D1%DD%C0%DF%BC%B0%BE%B0%FF%E1%F5%C1%FA%FD%E5%C0%FD%E7%FE%F7%E6%E6%F7%B0%A8%B0%DF%FD%E1%E6%E0%F3%E0%B2%F7%FE%B2%E0%FD%E1%F1%FD%B2%F6%F7%B2%E2%F3%FE%F3%F0%E0%F3%E1%B0%BE%B0%FF%E1%F5%DA%FB%F6%F7%C0%FD%E7%FE%F7%E6%E6%F7%B0%A8%B0%DD%F1%E7%FE%E6%F3%E0%B2%F7%FE%B2%E0%FD%E1%F1%FD%B2%F6%F7%B2%E2%F3%FE%F3%F0%E0%F3%E1%B0%BE%B0%FF%E1%F5%C3%E7%F7%E1%E6%FB%FD%FC%B0%A8%B0%C2%E0%F7%F5%E7%FC%E6%F3%B0%BE%B0%FF%E1%F5%D3%FC%E1%E5%F7%E0%B0%A8%B0%C0%F7%E1%E2%FD%FC%F6%F7%E0%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%C1%F1%FD%E0%F7%B0%A8%B03%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E7%FC%F3%B2%E4%F7%E8%B3%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%B0%A8%B0%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%E7%FC%F3%B2%E4%F7%E8%B0%BE%B0%FF%E1%F5%DB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%B0%A8%B0%DB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%CB%FD%E7%C1%F1%FD%E0%F7%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E1%F7%B2%F5%E7%F3%E0%F6%F3%E0s%B2%F6%F7%E1%E2%E7%7B%E1%B2%F6%F7%B2%F1%F3%F6%F3%B2%E2%E0%F7%F5%E7%FC%E6%F3%BC%B2%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F8%E7%F5%F3%E0%B2%E7%FC%F3%B2%E4%F7%E8%BC%B0%BE%B0%FF%E1%F5%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E1%F7%B2%F5%E7%F3%E0%F6%F3%E0s%B2%F3%E7%E6%FD%FFs%E6%FB%F1%F3%FF%F7%FC%E6%F7%B2%F6%F7%E1%E2%E7%7B%E1%B2%F6%F7%B2%F1%F3%F6%F3%B2%E2%E0%F7%F5%E7%FC%E6%F3%BC%B0%BE%B0%FF%E1%F5%D3%E7%E6%FA%FD%E0%B0%A8%B0%D3%E7%E6%FD%E0%7F%F3%B0%BE%B0%FF%E1%F5%C1%F7%E4%F7%E0%F3%FE%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E6%F3%FC%E6%F3%E1%B2%E4%F7%F1%F7%E1%B2%F1%FD%FF%FD%B2%E3%E7%FB%F7%E0%F3%B0%BE%B0%FF%E1%F5%CB%FD%E7%DE%F3%E1%E6%C1%F1%FD%E0%F7%B0%A8%B0%DE%F3%B2h%FE%E6%FB%FF%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%F5%E7%F3%E0%F6%F3%F6%F3%B2%F7%E1%B0%BE%B0%FF%E1%F5%D3%F1%E6%FB%E6%EB%D1%FD%FF%E2%FE%EB%B0%A8%B0%CB%F3%B2%FA%F3%B2%E0%F7%F3%FE%FB%E8%F3%F6%FD%B2%F7%E1%E6%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%BC%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%F7%E4%F7%E0%F3%FE%C6%FB%FF%F7%E1%B0%A8%B0%C2%E7%F7%F6%F7%B2%E0%F7%F3%FE%FB%E8%F3%E0%B2%F7%E1%E6%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%B2%F1%E7%F3%FC%E6%F3%E1%B2%E4%F7%F1%F7%E1%B2%E3%E7%FB%F7%E0%F3%B0%BE%B0%FF%E1%F5%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%C2%F3%FC%E6%F3%FE%FE%F3%B2%D1%FD%FF%E2%FE%F7%E6%F3%B0%BE%B0%FF%E1%F5%D7%EA%FB%E6%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%C1%F3%FE%FB%E0%B2%F6%F7%FE%B2%FF%FD%F6%FD%B2%E2%F3%FC%E6%F3%FE%FE%F3%B2%F1%FD%FF%E2%FE%F7%E6%F3%B0%BE%B0%FF%E1%F5%DF%FD%E4%F7%DD%FC%F7%B0%A8%B0%C2%F3%E1%F3%E0%B0%BE%B0%FF%E1%F5%D3%E7%F6%FB%FD%B0%A8%B0%D3%E7%F6%FB%FD%B0%BE%B0%FF%E1%F5%D1%FD%E0%E0%F7%F1%E6%B0%A8%B0%D1%FD%E0%E0%F7%F1%E6%FD%B0%BE%B0%FF%E1%F5%DB%FC%F1%FD%E0%E0%F7%F1%E6%B0%A8%B0%DB%FC%F1%FD%E0%E0%F7%F1%E6%FD%B0%BE%B0%FF%E1%F5%C5%FA%FB%E6%F7%D0%FD%F3%E0%F6%B0%A8%B0%C2%FB%E8%F3%E0%E0%F3%B2%F6%FB%F5%FB%E6%F3%FE%B0%BE%B0%FF%E1%F5%D1%FE%FD%E1%F7%B0%A8%B0%D1%F7%E0%E0%F3%E0%B0%BE%B0%FF%E1%F5%C7%FC%F1%FD%FF%E2%FE%F7%E6%F7%F6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%FC%FD%B2%F1%FD%FF%E2%FE%F7%E6%F3%F6%F3%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%E1%E7%E2%F7%E0%F3%F6%F3%BC%B2%C2%E7%FC%E6%E7%F3%F1%FBa%FC%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C7%FC%E1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%FC%FD%B2%E1%E7%E2%F7%E0%F3%F6%F3%BC%B2%C2%E7%FC%E6%E7%F3%F1%FBa%FC%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C2%F3%E1%E1%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%FF%7F%FC%FB%FF%F3%B2%FC%F7%F1%F7%E1%F3%E0%FB%F3%B2%E2%F3%E0%F3%B2%F3%E2%E0%FD%F0%F3%E0%B2%F7%E1%E6%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%C0%FD%E1%F1%FD%B0%BE%B0%FF%E1%F5%C1%FA%FD%E5%C5%FD%E0%F6%E1%B0%A8%B0%DF%FD%E1%E6%E0%F3%E0%B2%FE%F3%E1%B2%E1%FD%FE%E7%F1%FB%FD%FC%F7%E1%B0%BE%B0%FF%E1%F5%D3%FE%FE%B0%A8%B0%C6%FD%F6%F3%E1%B0%BE%B0%FF%E1%F5%C7%FC%F3%FC%E1%E5%F7%E0%F7%F6%B0%A8%B0%C1%FB%FC%B2%F1%FD%FC%E6%F7%E1%E6%F3%E0%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%C5%F7%FB%F5%FA%E6%B0%A8%B0%C2%F7%E1%FD%B0%EF%EF</div><a href="#" class="js-hidden rosco-LinkImages">0</a><a href="#" class="js-hidden rosco-LinkImages">1</a><a href="#" class="js-hidden rosco-LinkImages">2</a><a href="#" class="js-hidden rosco-LinkImages">3</a><a href="#" class="js-hidden rosco-LinkImages">4</a><a href="#" class="js-hidden rosco-LinkImages">5</a><a href="#" class="js-hidden rosco-LinkImages">6</a><a href="#" class="js-hidden rosco-LinkImages">7</a><a href="#" class="js-hidden rosco-LinkImages">8</a><a href="#" class="js-hidden rosco-LinkImages">9</a><a href="#" class="js-hidden rosco-LinkImages">10</a><a href="#" class="js-hidden rosco-LinkImages">11</a><a href="#" class="js-hidden rosco-LinkImages">12</a><a href="#" class="js-hidden rosco-LinkImages">13</a><a href="#" class="js-hidden rosco-LinkImages">14</a><a href="#" class="js-hidden rosco-LinkImages">15</a><a href="#" class="js-hidden rosco-LinkImages">16</a><a href="#" class="js-hidden rosco-LinkImages">17</a><a href="#" class="js-hidden rosco-LinkImages">18</a><a href="#" class="js-hidden rosco-LinkImages">19</a><a href="#" class="js-hidden rosco-LinkImages">20</a><a href="#" class="js-hidden rosco-LinkImages">21</a><a href="#" class="js-hidden rosco-LinkImages">22</a><a href="#" class="js-hidden rosco-LinkImages">23</a><a href="#" class="js-hidden rosco-LinkImages">24</a><a href="#" class="js-hidden rosco-LinkImages">25</a><a href="#" class="js-hidden rosco-LinkImages">26</a><a href="#" class="js-hidden rosco-LinkAudios">0</a><a href="#" class="js-hidden rosco-LinkAudios">1</a><a href="#" class="js-hidden rosco-LinkAudios">2</a><a href="#" class="js-hidden rosco-LinkAudios">3</a><a href="#" class="js-hidden rosco-LinkAudios">4</a><a href="#" class="js-hidden rosco-LinkAudios">5</a><a href="#" class="js-hidden rosco-LinkAudios">6</a><a href="#" class="js-hidden rosco-LinkAudios">7</a><a href="#" class="js-hidden rosco-LinkAudios">8</a><a href="#" class="js-hidden rosco-LinkAudios">9</a><a href="#" class="js-hidden rosco-LinkAudios">10</a><a href="#" class="js-hidden rosco-LinkAudios">11</a><a href="#" class="js-hidden rosco-LinkAudios">12</a><a href="#" class="js-hidden rosco-LinkAudios">13</a><a href="#" class="js-hidden rosco-LinkAudios">14</a><a href="#" class="js-hidden rosco-LinkAudios">15</a><a href="#" class="js-hidden rosco-LinkAudios">16</a><a href="#" class="js-hidden rosco-LinkAudios">17</a><a href="#" class="js-hidden rosco-LinkAudios">18</a><a href="#" class="js-hidden rosco-LinkAudios">19</a><a href="#" class="js-hidden rosco-LinkAudios">20</a><a href="#" class="js-hidden rosco-LinkAudios">21</a><a href="#" class="js-hidden rosco-LinkAudios">22</a><a href="#" class="js-hidden rosco-LinkAudios">23</a><a href="#" class="js-hidden rosco-LinkAudios">24</a><a href="#" class="js-hidden rosco-LinkAudios">25</a><a href="#" class="js-hidden rosco-LinkAudios">26</a><div class="rosco-extra-content"><p>Animo!!!!!</p></div><div class="rosco-bns js-hidden">Su navegador no es compatible con esta herramienta.</div></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx7uhfd6-2z82ogx3r</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Su historia</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Su historia</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Su historia</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx7uhfd6-2z82ogx3r</odePageId>
+      <odeBlockId>block-mx7uhkab-vn3tnxwur</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName>gallery</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx7uhfd6-2z82ogx3r</odePageId>
+          <odeBlockId>block-mx7uhkab-vn3tnxwur</odeBlockId>
+          <odeIdeviceId>idevice-1796319898353-2b8bjd4yq</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1796319898353-2b8bjd4yq" title="" href="{{context_path}}/content/resources/OIP (1).webp" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/OIP (1).webp" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div><div id="imageContainer_1" class="imageContainer"> <a idevice-id="idevice-1796319898353-2b8bjd4yq" title="" href="{{context_path}}/content/resources/OIP.webp" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/OIP.webp" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796319898353-2b8bjd4yq","img_0":{"img":"{{context_path}}/content/resources/OIP (1).webp","thumbnail":"{{context_path}}/content/resources/OIP (1).webp","title":"","linktitle":"","author":"","linkauthor":"","license":""},"img_1":{"img":"{{context_path}}/content/resources/OIP.webp","thumbnail":"{{context_path}}/content/resources/OIP.webp","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mx7uhfd6-2z82ogx3r</odePageId>
+      <odeBlockId>block-mx7ujohd-njukfnxii</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>info</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx7uhfd6-2z82ogx3r</odePageId>
+          <odeBlockId>block-mx7ujohd-njukfnxii</odeBlockId>
+          <odeIdeviceId>idevice-1796319997104-y2yoznbc8</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>San Fernando, una ciudad situada en la provincia de Cádiz, España, cuenta con una rica y fascinante historia que se remonta a tiempos antiguos. Conocida inicialmente como la Isla de León, su ubicación geográfica y estratégica, al borde de la Bahía de Cádiz, ha sido un factor determinante en su evolución a lo largo de los siglos. Desde sus orígenes como territorio controlado por la Casa de Arcos hasta su papel fundamental en la Guerra de la Independencia Española y su posterior desarrollo como una ciudad con fuerte tradición militar y naval, San Fernando ha sido testigo de numerosos episodios clave en la historia de España.</p>
+<p> </p>
+<p>Los Orígenes de la Isla de León<br />El nombre Isla de León se deriva de la familia Ponce de León, una de las más poderosas de la nobleza española, quienes durante siglos controlaron vastos territorios en Andalucía, incluyendo la isla que actualmente ocupa San Fernando. La Isla de León, por su ubicación, fue durante mucho tiempo un lugar de tránsito y abastecimiento para las embarcaciones que cruzaban el Caño de Sancti-Petri, conectando el río Guadalquivir con la Bahía de Cádiz.</p>
+<p>A principios del siglo XVIII, el desarrollo de la Isla de León estuvo obstaculizado por la cercana ciudad de Cádiz, que veía en la isla una amenaza para su supremacía comercial y militar. De hecho, se llegaron a emitir varias órdenes reales que prohibían la construcción de viviendas en la isla, por temor a que su urbanización pudiera desviar los suministros necesarios para Cádiz. Sin embargo, a pesar de estas restricciones, la población de la isla continuó creciendo, aunque de forma modesta, hasta que en 1766 la isla fue elevada al rango de villa por el Consejo de Castilla, estableciendo su independencia respecto a Cádiz.</p>
+<p>También te puede gustar<br />Playa de Camposoto en San Fernando: Guía Completa 2026<br />Qué ver en San Fernando: los 8 lugares imprescindibles<br />Cañaílla a los nacidos en la Isla<br />Por qué decimos güichi en San Fernando<br />Feria del Carmen y de la Sal.<br />El Puente Zuazo y su historia<br /> <br /> </p>
+<p> </p>
+<p> </p>
+<p>El Nacimiento de la Real Villa de la Isla de León, hasta su nombre de ciudad San Fernando<br />El 11 de enero de 1766, por orden del Consejo de Castilla, la Isla de León fue reconocida como una villa independiente con jurisdicción propia. Este evento se considera el “acta de nacimiento” de lo que más tarde sería conocido como San Fernando. En sus primeros años, la villa creció lentamente, con una economía basada principalmente en la agricultura, la pesca y la explotación de las salinas, que se encontraban en abundancia en la zona.</p>
+<p>Sin embargo, un cambio importante llegó con la decisión de establecer en la Isla de León el Arsenal de La Carraca, uno de los astilleros militares más importantes de España. Este astillero jugó un papel crucial en el desarrollo naval del país, y atrajo a la región a una gran cantidad de trabajadores, ingenieros y militares, lo que contribuyó al crecimiento demográfico y económico de la villa.</p>
+<p>En 1810, durante la Guerra de la Independencia Española, la Isla de León se convirtió en un bastión clave de la resistencia contra las tropas napoleónicas. La ciudad fue escenario de las Cortes de Cádiz, que se reunieron en la isla para redactar la primera Constitución de España en 1812, conocida como La Pepa. La Isla de León, junto con Cádiz, fue uno de los pocos lugares que resistieron el asedio francés, y su contribución a la causa española le valió, en 1813, la concesión del título de Ciudad y la adopción del nombre San Fernando en honor al rey Fernando VII.</p>
+<p> </p>
+<p>El Puente Zuazo: Testigo de la Historia<br />Uno de los elementos más icónicos de San Fernando es el Puente Zuazo, una estructura que data del siglo XII y que ha jugado un papel fundamental en la historia militar de la ciudad. Originalmente construido como acueducto y posteriormente para facilitar el acceso entre la Isla de León y el continente, el Puente Zuazo ha sido testigo de algunos de los momentos más cruciales en la historia de San Fernando.  Pincha aquí y te contamos más datos sobre el Puente Zuazo y su historia</p>
+<p>Durante la Guerra de la Independencia, el Puente Zuazo se convirtió en un punto estratégico de defensa. En 1810, las tropas españolas lo fortificaron para impedir el avance de las fuerzas napoleónicas hacia Cádiz. La resistencia en este punto clave ayudó a proteger a la ciudad de Cádiz y la Isla de León, lo que permitió a las Cortes de Cádiz continuar su labor en la redacción de la Constitución. Este puente ha sido, a lo largo de los siglos, un símbolo de la resistencia y la lucha por la libertad, no solo para San Fernando, sino para toda España.</p>
+<p> </p>
+<p>Siglo XIX: La Consolidación Militar y Naval<br />El siglo XIX fue un período de consolidación para San Fernando, que se desarrolló principalmente como una ciudad militar . El Arsenal de La Carraca continuó siendo un importante motor económico, y la ciudad albergó varias instituciones militares, incluida la Escuela de Suboficiales y otras dependencias navales. La Base Naval de La Carraca fue durante muchos años uno de los principales centros de la Armada Española, y sus astilleros jugaron un papel clave en la construcción y reparación de buques de guerra.</p>
+<p>Este auge militar atrajo a numerosas familias a San Fernando, lo que contribuyó a un crecimiento significativo de la población. La ciudad fue adaptándose a su nuevo rol como centro militar, con la construcción de nuevos edificios públicos, residencias para oficiales y una serie de mejoras en su infraestructura.</p>
+<p>Sin embargo, a finales del siglo XIX y principios del XX, la ciudad también comenzó a diversificar su economía. Las salinas , que habían sido una parte importante de la economía local, experimentaron un resurgimiento, y la pesca continuó siendo una fuente significativa de ingresos para los habitantes de San Fernando. El crecimiento demográfico también llevó a la expansión urbana, con la construcción de nuevos barrios y la modernización de sus calles.</p>
+<p> </p>
+<p>El Siglo XX: Modernización y Crecimiento<br />El siglo XX trajo consigo una serie de cambios importantes para San Fernando. Aunque la ciudad mantuvo su carácter militar, especialmente con la presencia continua de la Armada Española , también experimentó una modernización en sus infraestructuras y servicios. En la década de 1950, San Fernando comenzó a expandirse más allá de su núcleo original, y se construyeron nuevos barrios para albergar a una población que continuaba creciendo.</p>
+<p>Uno de los desarrollos más importantes de este período fue la mejora en las comunicaciones . El tren y las carreteras mejoraron las conexiones con Cádiz y el resto de Andalucía, lo que permitió un mayor flujo de personas y mercancías. El turismo también comenzó a desempeñar un papel más importante en la economía de la ciudad, especialmente con la cercanía de las playas de la Bahía de Cádiz y el Parque Natural de la Bahía de Cádiz, que atraían a visitantes en busca de naturaleza y tranquilidad.</p>
+<p>Además de la modernización económica, el siglo XX también fue testigo de un resurgimiento del patrimonio cultural de San Fernando. La ciudad se esforzó por preservar y destacar sus monumentos históricos, como el Real Teatro de Las Cortes , donde se celebraron las sesiones de las Cortes de Cádiz, y la restauración del Puente Zuazo , que sigue siendo uno de los símbolos más importantes de la ciudad. .</p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p>San Fernando en el Siglo XXI<br />Hoy en día, San Fernando es una ciudad que combina su rico pasado histórico con un presente moderno y dinámico. Aunque la Armada Española sigue teniendo una presencia importante en la ciudad, San Fernando ha diversificado su economía y se ha adaptado a los desafíos del siglo XXI.</p>
+<p>El turismo cultural ha crecido en importancia, con visitantes que acuden a conocer los lugares emblemáticos de la ciudad, como el Museo Naval de San Fernando , el Arsenal de La Carraca y el Real Teatro de Las Cortes . Además, la ciudad ha apostado por la sostenibilidad y la conservación de su entorno natural, siendo el Parque Natural Bahía de Cádiz un atractivo importante para los amantes de la naturaleza y el ecoturismo.</p>
+<p style="text-align: justify;">En resumen, la historia de San Fernando es la historia de una ciudad que ha sabido adaptarse a lo largo de los siglos a las necesidades y demandas de cada época. Desde sus orígenes como Isla de León , pasando por su papel crucial en la Guerra de la Independencia y su posterior consolidación como ciudad militar, hasta su evolución moderna como una ciudad vibrante y culturalmente rica, San Fernando sigue siendo un lugar clave en la historia de Andalucía y España.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796319997104-y2yoznbc8","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>San Fernando, una ciudad situada en la provincia de Cádiz, España, cuenta con una rica y fascinante historia que se remonta a tiempos antiguos. Conocida inicialmente como la Isla de León, su ubicación geográfica y estratégica, al borde de la Bahía de Cádiz, ha sido un factor determinante en su evolución a lo largo de los siglos. Desde sus orígenes como territorio controlado por la Casa de Arcos hasta su papel fundamental en la Guerra de la Independencia Española y su posterior desarrollo como una ciudad con fuerte tradición militar y naval, San Fernando ha sido testigo de numerosos episodios clave en la historia de España.</p>\n<p> </p>\n<p>Los Orígenes de la Isla de León<br />El nombre Isla de León se deriva de la familia Ponce de León, una de las más poderosas de la nobleza española, quienes durante siglos controlaron vastos territorios en Andalucía, incluyendo la isla que actualmente ocupa San Fernando. La Isla de León, por su ubicación, fue durante mucho tiempo un lugar de tránsito y abastecimiento para las embarcaciones que cruzaban el Caño de Sancti-Petri, conectando el río Guadalquivir con la Bahía de Cádiz.</p>\n<p>A principios del siglo XVIII, el desarrollo de la Isla de León estuvo obstaculizado por la cercana ciudad de Cádiz, que veía en la isla una amenaza para su supremacía comercial y militar. De hecho, se llegaron a emitir varias órdenes reales que prohibían la construcción de viviendas en la isla, por temor a que su urbanización pudiera desviar los suministros necesarios para Cádiz. Sin embargo, a pesar de estas restricciones, la población de la isla continuó creciendo, aunque de forma modesta, hasta que en 1766 la isla fue elevada al rango de villa por el Consejo de Castilla, estableciendo su independencia respecto a Cádiz.</p>\n<p>También te puede gustar<br />Playa de Camposoto en San Fernando: Guía Completa 2026<br />Qué ver en San Fernando: los 8 lugares imprescindibles<br />Cañaílla a los nacidos en la Isla<br />Por qué decimos güichi en San Fernando<br />Feria del Carmen y de la Sal.<br />El Puente Zuazo y su historia<br /> <br /> </p>\n<p> </p>\n<p> </p>\n<p>El Nacimiento de la Real Villa de la Isla de León, hasta su nombre de ciudad San Fernando<br />El 11 de enero de 1766, por orden del Consejo de Castilla, la Isla de León fue reconocida como una villa independiente con jurisdicción propia. Este evento se considera el “acta de nacimiento” de lo que más tarde sería conocido como San Fernando. En sus primeros años, la villa creció lentamente, con una economía basada principalmente en la agricultura, la pesca y la explotación de las salinas, que se encontraban en abundancia en la zona.</p>\n<p>Sin embargo, un cambio importante llegó con la decisión de establecer en la Isla de León el Arsenal de La Carraca, uno de los astilleros militares más importantes de España. Este astillero jugó un papel crucial en el desarrollo naval del país, y atrajo a la región a una gran cantidad de trabajadores, ingenieros y militares, lo que contribuyó al crecimiento demográfico y económico de la villa.</p>\n<p>En 1810, durante la Guerra de la Independencia Española, la Isla de León se convirtió en un bastión clave de la resistencia contra las tropas napoleónicas. La ciudad fue escenario de las Cortes de Cádiz, que se reunieron en la isla para redactar la primera Constitución de España en 1812, conocida como La Pepa. La Isla de León, junto con Cádiz, fue uno de los pocos lugares que resistieron el asedio francés, y su contribución a la causa española le valió, en 1813, la concesión del título de Ciudad y la adopción del nombre San Fernando en honor al rey Fernando VII.</p>\n<p> </p>\n<p>El Puente Zuazo: Testigo de la Historia<br />Uno de los elementos más icónicos de San Fernando es el Puente Zuazo, una estructura que data del siglo XII y que ha jugado un papel fundamental en la historia militar de la ciudad. Originalmente construido como acueducto y posteriormente para facilitar el acceso entre la Isla de León y el continente, el Puente Zuazo ha sido testigo de algunos de los momentos más cruciales en la historia de San Fernando.  Pincha aquí y te contamos más datos sobre el Puente Zuazo y su historia</p>\n<p>Durante la Guerra de la Independencia, el Puente Zuazo se convirtió en un punto estratégico de defensa. En 1810, las tropas españolas lo fortificaron para impedir el avance de las fuerzas napoleónicas hacia Cádiz. La resistencia en este punto clave ayudó a proteger a la ciudad de Cádiz y la Isla de León, lo que permitió a las Cortes de Cádiz continuar su labor en la redacción de la Constitución. Este puente ha sido, a lo largo de los siglos, un símbolo de la resistencia y la lucha por la libertad, no solo para San Fernando, sino para toda España.</p>\n<p> </p>\n<p>Siglo XIX: La Consolidación Militar y Naval<br />El siglo XIX fue un período de consolidación para San Fernando, que se desarrolló principalmente como una ciudad militar . El Arsenal de La Carraca continuó siendo un importante motor económico, y la ciudad albergó varias instituciones militares, incluida la Escuela de Suboficiales y otras dependencias navales. La Base Naval de La Carraca fue durante muchos años uno de los principales centros de la Armada Española, y sus astilleros jugaron un papel clave en la construcción y reparación de buques de guerra.</p>\n<p>Este auge militar atrajo a numerosas familias a San Fernando, lo que contribuyó a un crecimiento significativo de la población. La ciudad fue adaptándose a su nuevo rol como centro militar, con la construcción de nuevos edificios públicos, residencias para oficiales y una serie de mejoras en su infraestructura.</p>\n<p>Sin embargo, a finales del siglo XIX y principios del XX, la ciudad también comenzó a diversificar su economía. Las salinas , que habían sido una parte importante de la economía local, experimentaron un resurgimiento, y la pesca continuó siendo una fuente significativa de ingresos para los habitantes de San Fernando. El crecimiento demográfico también llevó a la expansión urbana, con la construcción de nuevos barrios y la modernización de sus calles.</p>\n<p> </p>\n<p>El Siglo XX: Modernización y Crecimiento<br />El siglo XX trajo consigo una serie de cambios importantes para San Fernando. Aunque la ciudad mantuvo su carácter militar, especialmente con la presencia continua de la Armada Española , también experimentó una modernización en sus infraestructuras y servicios. En la década de 1950, San Fernando comenzó a expandirse más allá de su núcleo original, y se construyeron nuevos barrios para albergar a una población que continuaba creciendo.</p>\n<p>Uno de los desarrollos más importantes de este período fue la mejora en las comunicaciones . El tren y las carreteras mejoraron las conexiones con Cádiz y el resto de Andalucía, lo que permitió un mayor flujo de personas y mercancías. El turismo también comenzó a desempeñar un papel más importante en la economía de la ciudad, especialmente con la cercanía de las playas de la Bahía de Cádiz y el Parque Natural de la Bahía de Cádiz, que atraían a visitantes en busca de naturaleza y tranquilidad.</p>\n<p>Además de la modernización económica, el siglo XX también fue testigo de un resurgimiento del patrimonio cultural de San Fernando. La ciudad se esforzó por preservar y destacar sus monumentos históricos, como el Real Teatro de Las Cortes , donde se celebraron las sesiones de las Cortes de Cádiz, y la restauración del Puente Zuazo , que sigue siendo uno de los símbolos más importantes de la ciudad. .</p>\n<p> </p>\n<p> </p>\n<p> </p>\n<p>San Fernando en el Siglo XXI<br />Hoy en día, San Fernando es una ciudad que combina su rico pasado histórico con un presente moderno y dinámico. Aunque la Armada Española sigue teniendo una presencia importante en la ciudad, San Fernando ha diversificado su economía y se ha adaptado a los desafíos del siglo XXI.</p>\n<p>El turismo cultural ha crecido en importancia, con visitantes que acuden a conocer los lugares emblemáticos de la ciudad, como el Museo Naval de San Fernando , el Arsenal de La Carraca y el Real Teatro de Las Cortes . Además, la ciudad ha apostado por la sostenibilidad y la conservación de su entorno natural, siendo el Parque Natural Bahía de Cádiz un atractivo importante para los amantes de la naturaleza y el ecoturismo.</p>\n<p style=\"text-align: justify;\">En resumen, la historia de San Fernando es la historia de una ciudad que ha sabido adaptarse a lo largo de los siglos a las necesidades y demandas de cada época. Desde sus orígenes como Isla de León , pasando por su papel crucial en la Guerra de la Independencia y su posterior consolidación como ciudad militar, hasta su evolución moderna como una ciudad vibrante y culturalmente rica, San Fernando sigue siendo un lugar clave en la historia de Andalucía y España.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxbst29i-gj448jhp3</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Sus Monumentos</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sus Monumentos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sus Monumentos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxbst29i-gj448jhp3</odePageId>
+      <odeBlockId>block-mxbsuocv-0p2fkvjtz</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>observe</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxbst29i-gj448jhp3</odePageId>
+          <odeBlockId>block-mxbsuocv-0p2fkvjtz</odeBlockId>
+          <odeIdeviceId>idevice-1796559015631-g90ow4blz</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Paseando por sus calles, plazas y alamedas, San Fernando se muestra al buen observador como un verdadero bosque de almenas blancas, altivas y caprichosas, cierros enrejados, miradores y balcones, cornisas y hornacinas multiformes. Participamos así en una interpretación única y personal de vivir la cal y la piedra. En ese paisaje urbano, monumentos y edificios de interés histórico y artístico reclaman nuestra visita.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796559015631-g90ow4blz","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Paseando por sus calles, plazas y alamedas, San Fernando se muestra al buen observador como un verdadero bosque de almenas blancas, altivas y caprichosas, cierros enrejados, miradores y balcones, cornisas y hornacinas multiformes. Participamos así en una interpretación única y personal de vivir la cal y la piedra. En ese paisaje urbano, monumentos y edificios de interés histórico y artístico reclaman nuestra visita.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxbst29i-gj448jhp3</odePageId>
+      <odeBlockId>block-mxbsv49p-heo1newdd</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName>gallery</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxbst29i-gj448jhp3</odePageId>
+          <odeBlockId>block-mxbsv49p-heo1newdd</odeBlockId>
+          <odeIdeviceId>idevice-1796559036252-004kr22n2</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1796559036252-004kr22n2" title="" href="{{context_path}}/content/resources/teatro-de-las-cortes-4.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/teatro-de-las-cortes-4.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796559036252-004kr22n2","img_0":{"img":"{{context_path}}/content/resources/teatro-de-las-cortes-4.jpg","thumbnail":"{{context_path}}/content/resources/teatro-de-las-cortes-4.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxbst29i-gj448jhp3</odePageId>
+      <odeBlockId>block-mxbsw8c0-vq6hcqm9z</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>info</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxbst29i-gj448jhp3</odePageId>
+          <odeBlockId>block-mxbsw8c0-vq6hcqm9z</odeBlockId>
+          <odeIdeviceId>idevice-1796559088175-0fb7kmgcg</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Dos factores que influyeron en el crecimiento de la Villa de la Real Isla de León fueron su incorporación a la Corona (1729) y el traslado del Departamento Marítimo (1769). La creación de Ayuntamiento propio (1766) y el aumento poblacional propiciaron la construcción de un equipamiento para el ocio.</p>
+<p>El teatro abrió en 1804. El ingeniero Antonio Prat lo acondicionó como Congreso durante los primeros días de septiembre de 1810. A partir día 24 de septiembre será sede de las Cortes Generales y Extraordinarias.</p>
+<p>El teatro se convertiría en «Cuna de Libertad». En el exterior se luchaba frente a las tropas invasoras del Imperio Napoleónico. En el interior del edifico se regulaban por primera vez en la Historia de España principios como Soberanía Nacional, Libertad de Imprenta o Igualdad ante la Ley.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796559088175-0fb7kmgcg","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Dos factores que influyeron en el crecimiento de la Villa de la Real Isla de León fueron su incorporación a la Corona (1729) y el traslado del Departamento Marítimo (1769). La creación de Ayuntamiento propio (1766) y el aumento poblacional propiciaron la construcción de un equipamiento para el ocio.</p>\n<p>El teatro abrió en 1804. El ingeniero Antonio Prat lo acondicionó como Congreso durante los primeros días de septiembre de 1810. A partir día 24 de septiembre será sede de las Cortes Generales y Extraordinarias.</p>\n<p>El teatro se convertiría en «Cuna de Libertad». En el exterior se luchaba frente a las tropas invasoras del Imperio Napoleónico. En el interior del edifico se regulaban por primera vez en la Historia de España principios como Soberanía Nacional, Libertad de Imprenta o Igualdad ante la Ley.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxbst29i-gj448jhp3</odePageId>
+      <odeBlockId>block-mxbswtqb-ot6oypyq1</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName>gallery</iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxbst29i-gj448jhp3</odePageId>
+          <odeBlockId>block-mxbswtqb-ot6oypyq1</odeBlockId>
+          <odeIdeviceId>idevice-1796559115906-npsohbdjz</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1796559115906-npsohbdjz" title="" href="{{context_path}}/content/resources/iglesia-del-carmen-muestra-3.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/iglesia-del-carmen-muestra-3.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796559115906-npsohbdjz","img_0":{"img":"{{context_path}}/content/resources/iglesia-del-carmen-muestra-3.jpg","thumbnail":"{{context_path}}/content/resources/iglesia-del-carmen-muestra-3.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxbst29i-gj448jhp3</odePageId>
+      <odeBlockId>block-mxbsytpi-cyo759s6x</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>info</iconName>
+      <odePagStructureOrder>4</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxbst29i-gj448jhp3</odePageId>
+          <odeBlockId>block-mxbsytpi-cyo759s6x</odeBlockId>
+          <odeIdeviceId>idevice-1796559209189-usx24k4o7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Fue fundada por la comunidad de frailes carmelitas a principios del s. XVIII, siendo el edificio religioso más antiguo de San Fernando hoy en funcionamiento. Es una iglesia donde el estilo barroco y el neoclásico conviven armoniosamente.</p>
+<p>A su interés artístico, se le une el histórico, pues tras promulgación de la Constitución de Cádiz las Cortes Generales continuaron sus sesiones en la Iglesia del Carmen entre el 14 de octubre de 1813 y el 15 de enero de 1814.</p>
+<p>El 27 de noviembre de 1813, las Cortes Generales aprobaron entre estos muros la concesión del título de ciudad con la denominación de “San Fernando”.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796559209189-usx24k4o7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Fue fundada por la comunidad de frailes carmelitas a principios del s. XVIII, siendo el edificio religioso más antiguo de San Fernando hoy en funcionamiento. Es una iglesia donde el estilo barroco y el neoclásico conviven armoniosamente.</p>\n<p>A su interés artístico, se le une el histórico, pues tras promulgación de la Constitución de Cádiz las Cortes Generales continuaron sus sesiones en la Iglesia del Carmen entre el 14 de octubre de 1813 y el 15 de enero de 1814.</p>\n<p>El 27 de noviembre de 1813, las Cortes Generales aprobaron entre estos muros la concesión del título de ciudad con la denominación de “San Fernando”.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxbst29i-gj448jhp3</odePageId>
+      <odeBlockId>block-mxbszeel-5y5ikleb7</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName>gallery</iconName>
+      <odePagStructureOrder>5</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxbst29i-gj448jhp3</odePageId>
+          <odeBlockId>block-mxbszeel-5y5ikleb7</odeBlockId>
+          <odeIdeviceId>idevice-1796559236013-ovv7bldlk</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1796559236013-ovv7bldlk" title="" href="{{context_path}}/content/resources/iglesia-mayor-tarde.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/iglesia-mayor-tarde.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796559236013-ovv7bldlk","img_0":{"img":"{{context_path}}/content/resources/iglesia-mayor-tarde.jpg","thumbnail":"{{context_path}}/content/resources/iglesia-mayor-tarde.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxbst29i-gj448jhp3</odePageId>
+      <odeBlockId>block-mxbt0blq-3qlvljvcm</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>gallery</iconName>
+      <odePagStructureOrder>6</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxbst29i-gj448jhp3</odePageId>
+          <odeBlockId>block-mxbt0blq-3qlvljvcm</odeBlockId>
+          <odeIdeviceId>idevice-1796559279037-pucrc4dah</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El templo destaca artísticamente por resumir las dos corrientes estilísticas más influyentes en la arquitectura local: el tardobarroco y el neoclasicismo.</p>
+<p>Tiene un gran valor sentimental para la población. Podemos decir que sus torres gemelas dan la bienvenida a todos los viajeros que se aproximan a nuestra ciudad.</p>
+<p>La iglesia Mayor de San Pedro y San Pablo constituye también uno de los hitos fundamentales en la trama urbana del casco antiguo de San Fernando.</p>
+<p>Tiene además gran valor histórico. Aquí prestaron juramento las primeras Cortes Constituyentes de España el 24 de Septiembre de 1810. Ocurrió en pleno asedio francés, cuando el Puente Suazo era el límite de la ‘España libre’. La ciudad contribuyó a escribir la primera página de la Historia Constitucional de España.</p>
+<p>El pintor José Casado del Alisal representó (1863) ese episodio histórico en un cuadro que se conserva y se puede ver hoy en el salón de sesiones del Congreso de los Diputados.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796559279037-pucrc4dah","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El templo destaca artísticamente por resumir las dos corrientes estilísticas más influyentes en la arquitectura local: el tardobarroco y el neoclasicismo.</p>\n<p>Tiene un gran valor sentimental para la población. Podemos decir que sus torres gemelas dan la bienvenida a todos los viajeros que se aproximan a nuestra ciudad.</p>\n<p>La iglesia Mayor de San Pedro y San Pablo constituye también uno de los hitos fundamentales en la trama urbana del casco antiguo de San Fernando.</p>\n<p>Tiene además gran valor histórico. Aquí prestaron juramento las primeras Cortes Constituyentes de España el 24 de Septiembre de 1810. Ocurrió en pleno asedio francés, cuando el Puente Suazo era el límite de la ‘España libre’. La ciudad contribuyó a escribir la primera página de la Historia Constitucional de España.</p>\n<p>El pintor José Casado del Alisal representó (1863) ese episodio histórico en un cuadro que se conserva y se puede ver hoy en el salón de sesiones del Congreso de los Diputados.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxbst29i-gj448jhp3</odePageId>
+      <odeBlockId>block-mxbt1puu-zb8e7hndm</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName>gallery</iconName>
+      <odePagStructureOrder>7</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxbst29i-gj448jhp3</odePageId>
+          <odeBlockId>block-mxbt1puu-zb8e7hndm</odeBlockId>
+          <odeIdeviceId>idevice-1796559344165-rosixp19s</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1796559344165-rosixp19s" title="" href="{{context_path}}/content/resources/castillo-sancti-petri-01.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/castillo-sancti-petri-01.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796559344165-rosixp19s","img_0":{"img":"{{context_path}}/content/resources/castillo-sancti-petri-01.jpg","thumbnail":"{{context_path}}/content/resources/castillo-sancti-petri-01.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxbst29i-gj448jhp3</odePageId>
+      <odeBlockId>block-mxbt24se-2xkbef9fw</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>info</iconName>
+      <odePagStructureOrder>8</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxbst29i-gj448jhp3</odePageId>
+          <odeBlockId>block-mxbt24se-2xkbef9fw</odeBlockId>
+          <odeIdeviceId>idevice-1796559363517-watyhb498</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Islote y castillo de Sancti Petri y el caño que les da nombre (entre los términos municipales de San Fernando y Chiclana de la Frontera) están vinculados históricamente a uno de los templos más importantes y famosos de la Antigüedad: el templo de Melqart (o Melkart) – Hércules.</p>
+<p>La historiografía mitológica atribuye a Hércules la fundación de Cádiz. Este habría llegado a la zona durante uno de sus Doce Trabajos: el robo de los toros del rey Gerión de Tartessos.</p>
+<p>La representación de la figura de este “héroe fundador” aparece en los actuales escudos de Cádiz, de la provincia gaditana y de Andalucía.</p>
+<p>La fama del templo se extendía por todo el Mediterráneo. Escritores clásicos como Estrabón, Filóstrato o Posidonio narran la visita de personajes como los cartagineses Amílcar Barca y Aníbal o el romano Julio César. Cuentan que Aníbal ofreció sus votos antes de emprender la conquista de la península Itálica. Dicen también que Julio César lloró ante la estatua de Alejandro Magno, pues, contando con su misma edad, aún no había alcanzado la gloria del macedonio.</p>
+<p>Estas historias y leyendas son explicadas de manera didáctica en las visitas que se realizan.</p>
+<p>También podremos conocer interesantes datos sobre la pesquería del atún (almadrabas); la construcción del castillo y la defensa del litoral de Cádiz en diferentes momentos de la Historia o los valores medioambientales de la isla de Sancti Petri. Además, este espacio único acoge actividades como talleres de astronomía, puestas de Sol, conciertos, eventos gastronómicos, y avistamiento de aves, entre muchas otras.</p>
+<p> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796559363517-watyhb498","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Islote y castillo de Sancti Petri y el caño que les da nombre (entre los términos municipales de San Fernando y Chiclana de la Frontera) están vinculados históricamente a uno de los templos más importantes y famosos de la Antigüedad: el templo de Melqart (o Melkart) – Hércules.</p>\n<p>La historiografía mitológica atribuye a Hércules la fundación de Cádiz. Este habría llegado a la zona durante uno de sus Doce Trabajos: el robo de los toros del rey Gerión de Tartessos.</p>\n<p>La representación de la figura de este “héroe fundador” aparece en los actuales escudos de Cádiz, de la provincia gaditana y de Andalucía.</p>\n<p>La fama del templo se extendía por todo el Mediterráneo. Escritores clásicos como Estrabón, Filóstrato o Posidonio narran la visita de personajes como los cartagineses Amílcar Barca y Aníbal o el romano Julio César. Cuentan que Aníbal ofreció sus votos antes de emprender la conquista de la península Itálica. Dicen también que Julio César lloró ante la estatua de Alejandro Magno, pues, contando con su misma edad, aún no había alcanzado la gloria del macedonio.</p>\n<p>Estas historias y leyendas son explicadas de manera didáctica en las visitas que se realizan.</p>\n<p>También podremos conocer interesantes datos sobre la pesquería del atún (almadrabas); la construcción del castillo y la defensa del litoral de Cádiz en diferentes momentos de la Historia o los valores medioambientales de la isla de Sancti Petri. Además, este espacio único acoge actividades como talleres de astronomía, puestas de Sol, conciertos, eventos gastronómicos, y avistamiento de aves, entre muchas otras.</p>\n<p> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxbst29i-gj448jhp3</odePageId>
+      <odeBlockId>block-mxbt3k7i-n5wwfksun</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName>gallery</iconName>
+      <odePagStructureOrder>9</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxbst29i-gj448jhp3</odePageId>
+          <odeBlockId>block-mxbt3k7i-n5wwfksun</odeBlockId>
+          <odeIdeviceId>idevice-1796559430157-mogdeu9nd</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1796559430157-mogdeu9nd" title="" href="{{context_path}}/content/resources/real-instituto-observatorio-armada-01-1.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/real-instituto-observatorio-armada-01-1.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796559430157-mogdeu9nd","img_0":{"img":"{{context_path}}/content/resources/real-instituto-observatorio-armada-01-1.jpg","thumbnail":"{{context_path}}/content/resources/real-instituto-observatorio-armada-01-1.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxbst29i-gj448jhp3</odePageId>
+      <odeBlockId>block-mxbt411x-etdhima4g</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>info</iconName>
+      <odePagStructureOrder>10</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxbst29i-gj448jhp3</odePageId>
+          <odeBlockId>block-mxbt411x-etdhima4g</odeBlockId>
+          <odeIdeviceId>idevice-1796559451989-h5hgkay6c</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El científico Jorge Juan, propuso la idea de instalar un observatorio en el Castillo de la Villa (Cádiz) y en 1753 nació el llamado Real Observatorio de Cádiz’.</p>
+<p>En 1798, el Observatorio fue trasladado al nuevo edificio en la Isla de León, planificado por el marqués de Ureña.</p>
+<p>Uno de los campos de investigación de Real Instituto y Observatorio de la Armada (ROA) es la Sección de Hora. Mantiene el patrón de la unidad básica de tiempo y la Escala de Tiempo Universal Coordinado (UTC – ROA), base de la hora legal española.</p>
+<p>Otras son las secciones de Geofísica y de Astronomía, realizando las observaciones que eran necesarias para la publicación del Almanaque Náutico y las Efemérides.</p>
+<p>Este centro es el primer observatorio geomagnético de España, por lo que también dispone de una estación sismológica.</p>
+<p>La Biblioteca del Observatorio está compuesta por más de 30.000 volúmenes y en su inventario cuenta con cuatro ejemplares incunables.</p>
+<p>La riqueza patrimonial, histórica, cultural y científica del ROA de San Fernando abarca además una importante Colección de instrumentos antiguos y su Archivo Histórico.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796559451989-h5hgkay6c","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El científico Jorge Juan, propuso la idea de instalar un observatorio en el Castillo de la Villa (Cádiz) y en 1753 nació el llamado Real Observatorio de Cádiz’.</p>\n<p>En 1798, el Observatorio fue trasladado al nuevo edificio en la Isla de León, planificado por el marqués de Ureña.</p>\n<p>Uno de los campos de investigación de Real Instituto y Observatorio de la Armada (ROA) es la Sección de Hora. Mantiene el patrón de la unidad básica de tiempo y la Escala de Tiempo Universal Coordinado (UTC – ROA), base de la hora legal española.</p>\n<p>Otras son las secciones de Geofísica y de Astronomía, realizando las observaciones que eran necesarias para la publicación del Almanaque Náutico y las Efemérides.</p>\n<p>Este centro es el primer observatorio geomagnético de España, por lo que también dispone de una estación sismológica.</p>\n<p>La Biblioteca del Observatorio está compuesta por más de 30.000 volúmenes y en su inventario cuenta con cuatro ejemplares incunables.</p>\n<p>La riqueza patrimonial, histórica, cultural y científica del ROA de San Fernando abarca además una importante Colección de instrumentos antiguos y su Archivo Histórico.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxbst29i-gj448jhp3</odePageId>
+      <odeBlockId>block-mxbt4l8m-1nplosozc</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>mi-anchor</iconName>
+      <odePagStructureOrder>11</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxbst29i-gj448jhp3</odePageId>
+          <odeBlockId>block-mxbt4l8m-1nplosozc</odeBlockId>
+          <odeIdeviceId>idevice-1796559478149-grd32o4x9</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Hay muchos más monumentos históricos en esta bella ciudad de los que hemos explicados anteriormente, como el Molino de Mareas "El Zaporito", el Panteón de Marinos Ilustres, el Castillo San Romualdo, el Puente Zuazo... En San Fernando se encuentran una infinidad de monumentos y es un orgullo para los Isleños poder decir que no son capaces de resumir en una sola página todos sus monumentos.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796559478149-grd32o4x9","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Hay muchos más monumentos históricos en esta bella ciudad de los que hemos explicados anteriormente, como el Molino de Mareas \"El Zaporito\", el Panteón de Marinos Ilustres, el Castillo San Romualdo, el Puente Zuazo... En San Fernando se encuentran una infinidad de monumentos y es un orgullo para los Isleños poder decir que no son capaces de resumir en una sola página todos sus monumentos.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx7unvt0-brit3s2u9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Personajes famosos</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Personajes famosos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Personajes famosos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx7unvt0-brit3s2u9</odePageId>
+      <odeBlockId>block-mx7unyrg-2taqvuq0v</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName>music</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx7unvt0-brit3s2u9</odePageId>
+          <odeBlockId>block-mx7unyrg-2taqvuq0v</odeBlockId>
+          <odeIdeviceId>idevice-1796320197050-qkb0yrmgi</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1796320197050-qkb0yrmgi" title="" href="{{context_path}}/content/resources/6f8af99f3871f29c851939343e7690d61484441580940974.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/6f8af99f3871f29c851939343e7690d61484441580940974.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796320197050-qkb0yrmgi","img_0":{"img":"{{context_path}}/content/resources/6f8af99f3871f29c851939343e7690d61484441580940974.jpg","thumbnail":"{{context_path}}/content/resources/6f8af99f3871f29c851939343e7690d61484441580940974.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mx7unvt0-brit3s2u9</odePageId>
+      <odeBlockId>block-mx7upq9b-zek7d9qzw</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>info</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx7unvt0-brit3s2u9</odePageId>
+          <odeBlockId>block-mx7upq9b-zek7d9qzw</odeBlockId>
+          <odeIdeviceId>idevice-1796320279343-4ho6o320a</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Camarón de la Isla es un nombre imprescindible para comprender el cante jondo de la segunda mitad del siglo XX. Se le considera uno de los mejores cantaores de flamenco de todos los tiempos y, en opinión de muchos, un revolucionario del cante que contribuyó, junto a Enrique Morente, al renacer de un género que atravesaba una grave crisis, transformándolo desde dentro, aunque respetando sus esencias más genuinas. Su figura, que ha traspasado las fronteras del flamenco, así como su temprana muerte y las muestras de su arte que han quedado grabadas han propiciado la creación de una leyenda alrededor de su persona que se ha extendido por todo el mundo.</p>
+<p>En 1968 inició una ampliación y renovación de su lenguaje musical y a partir de 1979 intensificó sus esfuerzos por hacer del arte flamenco un género más asequible para el público en general. Pese a las críticas de los más puristas, Camarón opinaba que no tenía sentido cantar algo que ya habían hecho otros "como un disco" si no le podía dar algo de sí mismo, que es lo que él hacía. Su disco La leyenda del tiempo es, de entre sus diecinueve magníficos LP's, el más destacable por la gran innovación que supuso su aparición en el cante jondo.</p>
+<p> <br />Camarón de la Isla</p>
+<p>Nacido en San Fernando, provincia de Cádiz, en 1952, José Monje Cruz fue el séptimo de los ocho hijos de un herrero gitano, Luis Monje, que murió siendo él un niño, y de una canastera, Juana. Su apodo, “Camarón”, le vino dado de la mano de un tío suyo, quien pensaba que su cabello rubio y su piel clara no encajaba con el estereotipo de un muchacho calé. Sintió desde niño la afición por el mundo de los toros, e incluso intentó iniciarse en el Arte de Cúchares, pero vio que no era lo suyo y se inclinó por el cante, algo habitual en su familia (su padre entonaba bien), donde se veneraban figuras como La Perla de Cádiz o El Chaqueta.</p>
+<p>De hecho, se le consideró un niño prodigio, ya que su cante causaba la admiración de todo aquel que le escuchara. Con siete años cantaba en los trenes y autocares que iban de la isla de San Fernando a Chiclana o Jerez, junto a su compañero Rancapino, y sus dotes flamencas se afianzaron en las innumerables fiestas flamencas que su familia solía preparar. Su paso por las escuelas fue muy breve, pues muy pronto comenzó a trabajar en la herrería de su padre, a la vez que cantaba para ganar algún dinero con el que contribuir a la exigua economía familiar.</p>
+<p>Uno de los locales que más frecuentó fue la Venta Vargas, donde Manolo Caracol, reputado genio del cante, reconoció su talento, e incluso le animó para que se presentara, en 1962, al concurso de cante flamenco del Festival de Montilla, el cual ganó, con lo que se inició su vida como cantante profesional, dejando definitivamente atrás su infancia. De hecho, su madre falsificó un papel, mintiendo en su edad, para que pudiera desplazarse a la Feria de Sevilla de 1963 cuando tenía tan sólo doce años; allí fue escuchado y alabado por el mismísimo Antonio Mairena. Su fama, a pesar de la edad, era ya incuestionable.</p>
+<p>Trabajó por toda Andalucía, sobre todo en Cádiz y en la Taberna Gitana de Málaga, y participó en uno de los eventos más importantes del universo flamenco, el Festival de Mairena. Cuando contaba sólo con dieciséis años, la compañía de Miguel de los Reyes le llevó a Madrid, donde durante mucho tiempo estuvo contratado en un tablao llamado Torres Bermejas. Muchas noches, de madrugada, Camarón continuaba cantando en El Palomar, una antigua venta en las afueras de Madrid, dedicado, pues, en cuerpo y alma a su profesión. Su fama se acrecentó, por lo que de los tablaos pasó a los festivales, donde su arte pudo ser mejor apreciado por sus seguidores, que ya comenzaban a formar legión.</p>
+<p>De Paco de Lucía a Tomatito</p>
+<p>Sería en Madrid donde conociera al algecireño Paco de Lucía, con quien compartiera una buena parte de su carrera artística, grabando un total de ocho discos de larga duración entre 1968 y 1977. Con él grabaría su primer elepé, Al verte las flores lloran, en 1968, un trabajo que marca la tónica de sus primeras grabaciones, en las que Camarón pone su máximo empeño en seguir la tradición del cante clásico más ortodoxo, muy respetuoso con la tradición.</p>
+<p>No obstante, su espíritu inquieto y su amistad con los jóvenes valores gitanos de la época hicieron que buscara otros horizontes para su arte. Precisamente, sería en 1979 cuando realizara la primera grabación sin Paco de Lucía, La leyenda del tiempo, obra clave para entender el particular universo creativo de Camarón. El disco, el primero que grabara con su amigo Tomatito a la guitarra, fue una auténtica revolución en el mundo del cante, y la primera toma de contacto con el particular calvario que Camarón hubo de sufrir durante el resto de su carrera por las voces críticas que le censuraban que había “traicionado” la ortodoxia y la tradición que tan ponderada había sido antaño por parte de sus mentores. Se cuenta que hubo seguidores que, tras escuchar el disco, acudían a las tiendas para devolverlo porque “ése no era Camarón”.</p>
+<p> <br />Camarón con Paco de Lucía</p>
+<p>La grabación, producida por Ricardo Pachón, quien ya apostara por artistas tan transgresores como los hermanos Amador (Pata Negra) o Kiko Veneno, se alejaba, bien es cierto, de la ortodoxia de guitarra, palmas y coros para introducir elementos lejanos a los palos clásicos del cante, con concesiones al rock, el jazz y las tradiciones orientales, aunque no dejara de ser un producto netamente flamenco.</p>
+<p>El disco incluyó instrumentos hasta ese momento desconocidos en un disco de cantaores: bajo, batería, percusión, piano Fender, teclados, guitarra eléctrica, cítara... (andando el tiempo se atrevió incluso con toda una orquesta de cuerda, la Royal Philarmonic Orchestra, en su elepé Soy gitano, de 1989), aunque Camarón canta en él con el mismo sentimiento que en sus trabajos anteriores. El de San Fernando tenía la idea de acercar el cante a un público poco acostumbrado al flamenco convencional, introduciendo instrumentaciones e innovaciones estilísticas que sonaran “mejor” para el público joven, con la intención de que fuera un arte más creativo.</p>
+<p>Son famosas, en este sentido, las ideas que expresara en una entrevista: "El flamenco está hecho, pero sobre lo hecho se puede seguir creando sin engañar, sin mistificar. ¿Por qué tenemos que hacer todos la soleá exactamente igual, como si fuéramos un disco? Si yo puedo añadirle algo propio, enriquecerla, sin desvirtuar lo que es el cante por soleá, ¿por qué no voy a hacerlo?". El cambio experimentado fue tan profundo que incluso cambió su imagen; abandonó, así, el soniquete “De la Isla” en su nombre, presentó su disco con una portada diferente a las anteriores, más “moderna”, y lució una barba que ya le acompañó para siempre.</p>
+<p>A pesar del significado y la enorme influencia que tuvo este disco, el esmero con que fue grabado y las expectativas que despertó entre sus creadores, fue un fracaso total de ventas (apenas se llegaron a las seis mil copias). Aún así, el disco supuso un cambio radical en la escena flamenca; sin saberlo, Camarón abrió una puerta que revolucionó el arte desde dentro y que dio pie al movimiento de “los jóvenes flamencos” (a él le gustaba llamarlo “flamenco rock gitano”), que tantos frutos ha dado y que tantas opciones ha concedido al mestizaje musical entre diversas culturas y modos de entender la música gitana. No fue extraño que Camarón iniciara otras colaboraciones con artistas alejados del flamenco, como los interpretes de jazz Jorge Pardo o Charles Benevent, e incluso existen algunas grabaciones en las que hace incursiones en el rock, como en algunas del grupo Alameda o incluso en solitario.</p>
+<p> <br />En una actuación con Tomatito</p>
+<p>A partir de ese momento Camarón presentó dos caras: una más comercial, la que ofrecía en sus grabaciones, que poco a poco iban siendo conocidas en gran parte del mundo; y otra más gitana y sobria, la de sus actuaciones en directo. Así, mientras sus discos eran consumidos por un público más abierto y heterodoxo, sus apariciones en los festivales se convertían en auténticas fiestas en las que el público, en su mayoría gitano, asistía con auténtica devoción y fervor casi místico.</p>
+<p>El fenómeno fue en aumento, y en aquellos festivales donde aparecía, como en el prestigioso Cante de las Minas de la Unión de 1983, sus seguidores, que eran ya multitud, asistían embobados al espectáculo de un Camarón entregado hasta la extenuación en su cante, aunque una vez acabada su actuación (generalmente terminada con un delirio de aplausos y vítores, y un cantaor abandonando el escenario en plena catarsis), los espectadores se iban ruidosamente de la sala, sin respetar al siguiente artista. Nunca en la historia del cante se habían dado tales manifestaciones masivas, y ése era un argumento incontestable para los que criticaban su arte (la mayoría del público era gitano, cuyo instinto musical es, a la postre, el juez final y supremo del flamenco); fue, en definitiva, un fenómeno social que, no obstante, no enturbió la enorme calidad artística de su carrera.</p>
+<p>El éxito y la agonía</p>
+<p>Fue también la época en la que Camarón comenzó a notar los efectos del consumo de drogas. El cantaor, de hecho, soportó su adicción hasta que tuvo que someterse, a finales de la década de los ochenta, a una cura de desintoxicación por el consumo habitual de cocaína y heroína (aunque nunca lo hizo por vía intravenosa).</p>
+<p>A este hecho se sumó el grave accidente de tráfico que sufriera el 17 de octubre de 1986 (resultó gravemente herido al chocar su vehículo frontalmente con otros dos turismos, cuyos conductores murieron en el acto), por el que fue condenado a un año de prisión menor por un delito de imprudencia temeraria (aunque no fue encarcelado, ya que no tenía antecedentes) y su detención, el 27 de agosto de 1988 en San Fernando, por insultar e intentar agredir a un agente municipal que le recriminó el mal estacionamiento de su vehículo (fue encarcelado por espacio de dos días). Todo ello contribuyó a crear una “leyenda negra” alrededor de su persona, lo que ocasionó que surgieran rumores y comentarios malintencionados que llegaron incluso a propagar la falacia de que el cantaor había contraído el sida.</p>
+<p>En 1989, entre marzo y septiembre, grabó en Sevilla y en Londres el disco Soy gitano, en el que colaboraron la Royal Philarmonic Orchestra y Ana Belén (cantando a dúo una canción compuesta por Juan Luis Guerra, "Amor de conuco"). Cuando grababa un nuevo disco con Paco de Lucía, en septiembre de 1991, su representante durante 20 años y que sólo contrataba sus recitales, Jesús Antonio Pulpón, anunció que Camarón actuaría en la ceremonia de apertura de los Juegos Olímpicos de Barcelona, pero meses después, en febrero de 1992, la organización lo excluyó de dicha ceremonia, si bien incluyó dos actuaciones suyas ese verano dentro del Festival de las Artes de la Olimpiada Cultural (las cuales nunca llegaron a producirse).</p>
+<p> <br />Camarón en su última aparición<br />en público (enero de 1992)</p>
+<p>Su última actuación pública tuvo lugar el 26 de enero de 1992, en el colegio mayor San Juan Evangelista de Madrid. A finales de marzo de ese mismo año viajó hasta Barcelona para grabar un vídeo de promoción del Pabellón Español en la Expo 92 de Sevilla, y aprovechó este viaje para someterse a unas pruebas por una afección pulmonar, por lo que permaneció ingresado cinco días en la clínica Quirón.</p>
+<p>Pese a mantenerse en un principio en secreto el resultado de las pruebas médicas, el 8 de abril fue trasladado a la clínica Mayo de Rochester (Minnesota), para someterse a mayores pruebas ante un posible diagnóstico de cáncer de pulmón. A principios de mayo de 1992 regresó a España para continuar con un tratamiento de reposo, que duró tres meses.</p>
+<p>El 12 de mayo de 1992 anunció la publicación del que sería su último disco, Potro de rabia y miel, en colaboración con Paco de Lucía, que además de tocar dirigió y realizó la producción del disco, y de Miquel Barceló, que realizó el dibujo que sirvió de portada. Para la VII Bienal de Arte Flamenco de Sevilla, que se iba a celebrar en el mes de septiembre de 1992, estaba previsto que el espectáculo inaugural fuera una mezcla de cante y toreo, que iba a correr a cargo de Camarón y Curro Romero en La Maestranza.</p>
+<p>Sin embargo, la muerte sorprendió al cantaor cuando, tras acudir al Hospital Germans Trias i Pujol de Badalona, la grave afección pulmonar que padecía pudo con él. Camarón fue un fumador empedernido, y aunque había abandonado la cocaína y la heroína hacía cuatro años, no pudo contener su impulso de fumar hasta sesenta cigarrillos diarios, lo que fue, sin lugar a dudas, el principal causante de su temprana muerte. Su sepelio fue multitudinario; se calcula que cincuenta mil personas se dieron cita en el cementerio de su ciudad natal, donde sus restos fueron enterrados en un mausoleo. El artista estaba casado con quien fuera su compañera de toda la vida, Dolores Montoya, conocida con el cariñoso apelativo de “Chispa”, con quien tuvo cuatro hijos, Luis, Gema, Rocío y José “Joseíyo”.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796320279343-4ho6o320a","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Camarón de la Isla es un nombre imprescindible para comprender el cante jondo de la segunda mitad del siglo XX. Se le considera uno de los mejores cantaores de flamenco de todos los tiempos y, en opinión de muchos, un revolucionario del cante que contribuyó, junto a Enrique Morente, al renacer de un género que atravesaba una grave crisis, transformándolo desde dentro, aunque respetando sus esencias más genuinas. Su figura, que ha traspasado las fronteras del flamenco, así como su temprana muerte y las muestras de su arte que han quedado grabadas han propiciado la creación de una leyenda alrededor de su persona que se ha extendido por todo el mundo.</p>\n<p>En 1968 inició una ampliación y renovación de su lenguaje musical y a partir de 1979 intensificó sus esfuerzos por hacer del arte flamenco un género más asequible para el público en general. Pese a las críticas de los más puristas, Camarón opinaba que no tenía sentido cantar algo que ya habían hecho otros \"como un disco\" si no le podía dar algo de sí mismo, que es lo que él hacía. Su disco La leyenda del tiempo es, de entre sus diecinueve magníficos LP's, el más destacable por la gran innovación que supuso su aparición en el cante jondo.</p>\n<p> <br />Camarón de la Isla</p>\n<p>Nacido en San Fernando, provincia de Cádiz, en 1952, José Monje Cruz fue el séptimo de los ocho hijos de un herrero gitano, Luis Monje, que murió siendo él un niño, y de una canastera, Juana. Su apodo, “Camarón”, le vino dado de la mano de un tío suyo, quien pensaba que su cabello rubio y su piel clara no encajaba con el estereotipo de un muchacho calé. Sintió desde niño la afición por el mundo de los toros, e incluso intentó iniciarse en el Arte de Cúchares, pero vio que no era lo suyo y se inclinó por el cante, algo habitual en su familia (su padre entonaba bien), donde se veneraban figuras como La Perla de Cádiz o El Chaqueta.</p>\n<p>De hecho, se le consideró un niño prodigio, ya que su cante causaba la admiración de todo aquel que le escuchara. Con siete años cantaba en los trenes y autocares que iban de la isla de San Fernando a Chiclana o Jerez, junto a su compañero Rancapino, y sus dotes flamencas se afianzaron en las innumerables fiestas flamencas que su familia solía preparar. Su paso por las escuelas fue muy breve, pues muy pronto comenzó a trabajar en la herrería de su padre, a la vez que cantaba para ganar algún dinero con el que contribuir a la exigua economía familiar.</p>\n<p>Uno de los locales que más frecuentó fue la Venta Vargas, donde Manolo Caracol, reputado genio del cante, reconoció su talento, e incluso le animó para que se presentara, en 1962, al concurso de cante flamenco del Festival de Montilla, el cual ganó, con lo que se inició su vida como cantante profesional, dejando definitivamente atrás su infancia. De hecho, su madre falsificó un papel, mintiendo en su edad, para que pudiera desplazarse a la Feria de Sevilla de 1963 cuando tenía tan sólo doce años; allí fue escuchado y alabado por el mismísimo Antonio Mairena. Su fama, a pesar de la edad, era ya incuestionable.</p>\n<p>Trabajó por toda Andalucía, sobre todo en Cádiz y en la Taberna Gitana de Málaga, y participó en uno de los eventos más importantes del universo flamenco, el Festival de Mairena. Cuando contaba sólo con dieciséis años, la compañía de Miguel de los Reyes le llevó a Madrid, donde durante mucho tiempo estuvo contratado en un tablao llamado Torres Bermejas. Muchas noches, de madrugada, Camarón continuaba cantando en El Palomar, una antigua venta en las afueras de Madrid, dedicado, pues, en cuerpo y alma a su profesión. Su fama se acrecentó, por lo que de los tablaos pasó a los festivales, donde su arte pudo ser mejor apreciado por sus seguidores, que ya comenzaban a formar legión.</p>\n<p>De Paco de Lucía a Tomatito</p>\n<p>Sería en Madrid donde conociera al algecireño Paco de Lucía, con quien compartiera una buena parte de su carrera artística, grabando un total de ocho discos de larga duración entre 1968 y 1977. Con él grabaría su primer elepé, Al verte las flores lloran, en 1968, un trabajo que marca la tónica de sus primeras grabaciones, en las que Camarón pone su máximo empeño en seguir la tradición del cante clásico más ortodoxo, muy respetuoso con la tradición.</p>\n<p>No obstante, su espíritu inquieto y su amistad con los jóvenes valores gitanos de la época hicieron que buscara otros horizontes para su arte. Precisamente, sería en 1979 cuando realizara la primera grabación sin Paco de Lucía, La leyenda del tiempo, obra clave para entender el particular universo creativo de Camarón. El disco, el primero que grabara con su amigo Tomatito a la guitarra, fue una auténtica revolución en el mundo del cante, y la primera toma de contacto con el particular calvario que Camarón hubo de sufrir durante el resto de su carrera por las voces críticas que le censuraban que había “traicionado” la ortodoxia y la tradición que tan ponderada había sido antaño por parte de sus mentores. Se cuenta que hubo seguidores que, tras escuchar el disco, acudían a las tiendas para devolverlo porque “ése no era Camarón”.</p>\n<p> <br />Camarón con Paco de Lucía</p>\n<p>La grabación, producida por Ricardo Pachón, quien ya apostara por artistas tan transgresores como los hermanos Amador (Pata Negra) o Kiko Veneno, se alejaba, bien es cierto, de la ortodoxia de guitarra, palmas y coros para introducir elementos lejanos a los palos clásicos del cante, con concesiones al rock, el jazz y las tradiciones orientales, aunque no dejara de ser un producto netamente flamenco.</p>\n<p>El disco incluyó instrumentos hasta ese momento desconocidos en un disco de cantaores: bajo, batería, percusión, piano Fender, teclados, guitarra eléctrica, cítara... (andando el tiempo se atrevió incluso con toda una orquesta de cuerda, la Royal Philarmonic Orchestra, en su elepé Soy gitano, de 1989), aunque Camarón canta en él con el mismo sentimiento que en sus trabajos anteriores. El de San Fernando tenía la idea de acercar el cante a un público poco acostumbrado al flamenco convencional, introduciendo instrumentaciones e innovaciones estilísticas que sonaran “mejor” para el público joven, con la intención de que fuera un arte más creativo.</p>\n<p>Son famosas, en este sentido, las ideas que expresara en una entrevista: \"El flamenco está hecho, pero sobre lo hecho se puede seguir creando sin engañar, sin mistificar. ¿Por qué tenemos que hacer todos la soleá exactamente igual, como si fuéramos un disco? Si yo puedo añadirle algo propio, enriquecerla, sin desvirtuar lo que es el cante por soleá, ¿por qué no voy a hacerlo?\". El cambio experimentado fue tan profundo que incluso cambió su imagen; abandonó, así, el soniquete “De la Isla” en su nombre, presentó su disco con una portada diferente a las anteriores, más “moderna”, y lució una barba que ya le acompañó para siempre.</p>\n<p>A pesar del significado y la enorme influencia que tuvo este disco, el esmero con que fue grabado y las expectativas que despertó entre sus creadores, fue un fracaso total de ventas (apenas se llegaron a las seis mil copias). Aún así, el disco supuso un cambio radical en la escena flamenca; sin saberlo, Camarón abrió una puerta que revolucionó el arte desde dentro y que dio pie al movimiento de “los jóvenes flamencos” (a él le gustaba llamarlo “flamenco rock gitano”), que tantos frutos ha dado y que tantas opciones ha concedido al mestizaje musical entre diversas culturas y modos de entender la música gitana. No fue extraño que Camarón iniciara otras colaboraciones con artistas alejados del flamenco, como los interpretes de jazz Jorge Pardo o Charles Benevent, e incluso existen algunas grabaciones en las que hace incursiones en el rock, como en algunas del grupo Alameda o incluso en solitario.</p>\n<p> <br />En una actuación con Tomatito</p>\n<p>A partir de ese momento Camarón presentó dos caras: una más comercial, la que ofrecía en sus grabaciones, que poco a poco iban siendo conocidas en gran parte del mundo; y otra más gitana y sobria, la de sus actuaciones en directo. Así, mientras sus discos eran consumidos por un público más abierto y heterodoxo, sus apariciones en los festivales se convertían en auténticas fiestas en las que el público, en su mayoría gitano, asistía con auténtica devoción y fervor casi místico.</p>\n<p>El fenómeno fue en aumento, y en aquellos festivales donde aparecía, como en el prestigioso Cante de las Minas de la Unión de 1983, sus seguidores, que eran ya multitud, asistían embobados al espectáculo de un Camarón entregado hasta la extenuación en su cante, aunque una vez acabada su actuación (generalmente terminada con un delirio de aplausos y vítores, y un cantaor abandonando el escenario en plena catarsis), los espectadores se iban ruidosamente de la sala, sin respetar al siguiente artista. Nunca en la historia del cante se habían dado tales manifestaciones masivas, y ése era un argumento incontestable para los que criticaban su arte (la mayoría del público era gitano, cuyo instinto musical es, a la postre, el juez final y supremo del flamenco); fue, en definitiva, un fenómeno social que, no obstante, no enturbió la enorme calidad artística de su carrera.</p>\n<p>El éxito y la agonía</p>\n<p>Fue también la época en la que Camarón comenzó a notar los efectos del consumo de drogas. El cantaor, de hecho, soportó su adicción hasta que tuvo que someterse, a finales de la década de los ochenta, a una cura de desintoxicación por el consumo habitual de cocaína y heroína (aunque nunca lo hizo por vía intravenosa).</p>\n<p>A este hecho se sumó el grave accidente de tráfico que sufriera el 17 de octubre de 1986 (resultó gravemente herido al chocar su vehículo frontalmente con otros dos turismos, cuyos conductores murieron en el acto), por el que fue condenado a un año de prisión menor por un delito de imprudencia temeraria (aunque no fue encarcelado, ya que no tenía antecedentes) y su detención, el 27 de agosto de 1988 en San Fernando, por insultar e intentar agredir a un agente municipal que le recriminó el mal estacionamiento de su vehículo (fue encarcelado por espacio de dos días). Todo ello contribuyó a crear una “leyenda negra” alrededor de su persona, lo que ocasionó que surgieran rumores y comentarios malintencionados que llegaron incluso a propagar la falacia de que el cantaor había contraído el sida.</p>\n<p>En 1989, entre marzo y septiembre, grabó en Sevilla y en Londres el disco Soy gitano, en el que colaboraron la Royal Philarmonic Orchestra y Ana Belén (cantando a dúo una canción compuesta por Juan Luis Guerra, \"Amor de conuco\"). Cuando grababa un nuevo disco con Paco de Lucía, en septiembre de 1991, su representante durante 20 años y que sólo contrataba sus recitales, Jesús Antonio Pulpón, anunció que Camarón actuaría en la ceremonia de apertura de los Juegos Olímpicos de Barcelona, pero meses después, en febrero de 1992, la organización lo excluyó de dicha ceremonia, si bien incluyó dos actuaciones suyas ese verano dentro del Festival de las Artes de la Olimpiada Cultural (las cuales nunca llegaron a producirse).</p>\n<p> <br />Camarón en su última aparición<br />en público (enero de 1992)</p>\n<p>Su última actuación pública tuvo lugar el 26 de enero de 1992, en el colegio mayor San Juan Evangelista de Madrid. A finales de marzo de ese mismo año viajó hasta Barcelona para grabar un vídeo de promoción del Pabellón Español en la Expo 92 de Sevilla, y aprovechó este viaje para someterse a unas pruebas por una afección pulmonar, por lo que permaneció ingresado cinco días en la clínica Quirón.</p>\n<p>Pese a mantenerse en un principio en secreto el resultado de las pruebas médicas, el 8 de abril fue trasladado a la clínica Mayo de Rochester (Minnesota), para someterse a mayores pruebas ante un posible diagnóstico de cáncer de pulmón. A principios de mayo de 1992 regresó a España para continuar con un tratamiento de reposo, que duró tres meses.</p>\n<p>El 12 de mayo de 1992 anunció la publicación del que sería su último disco, Potro de rabia y miel, en colaboración con Paco de Lucía, que además de tocar dirigió y realizó la producción del disco, y de Miquel Barceló, que realizó el dibujo que sirvió de portada. Para la VII Bienal de Arte Flamenco de Sevilla, que se iba a celebrar en el mes de septiembre de 1992, estaba previsto que el espectáculo inaugural fuera una mezcla de cante y toreo, que iba a correr a cargo de Camarón y Curro Romero en La Maestranza.</p>\n<p>Sin embargo, la muerte sorprendió al cantaor cuando, tras acudir al Hospital Germans Trias i Pujol de Badalona, la grave afección pulmonar que padecía pudo con él. Camarón fue un fumador empedernido, y aunque había abandonado la cocaína y la heroína hacía cuatro años, no pudo contener su impulso de fumar hasta sesenta cigarrillos diarios, lo que fue, sin lugar a dudas, el principal causante de su temprana muerte. Su sepelio fue multitudinario; se calcula que cincuenta mil personas se dieron cita en el cementerio de su ciudad natal, donde sus restos fueron enterrados en un mausoleo. El artista estaba casado con quien fuera su compañera de toda la vida, Dolores Montoya, conocida con el cariñoso apelativo de “Chispa”, con quien tuvo cuatro hijos, Luis, Gema, Rocío y José “Joseíyo”.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mx7unvt0-brit3s2u9</odePageId>
+      <odeBlockId>block-mx7urhv6-q8m76ymwy</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName>mi-add_location</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx7unvt0-brit3s2u9</odePageId>
+          <odeBlockId>block-mx7urhv6-q8m76ymwy</odeBlockId>
+          <odeIdeviceId>idevice-1796320361777-15ff8iya6</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1796320361777-15ff8iya6" title="" href="{{context_path}}/content/resources/179cb09e-2ccf-4562-a214-68334986974e_source-aspect-ratio_1600w_0.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/179cb09e-2ccf-4562-a214-68334986974e_source-aspect-ratio_1600w_0.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796320361777-15ff8iya6","img_0":{"img":"{{context_path}}/content/resources/179cb09e-2ccf-4562-a214-68334986974e_source-aspect-ratio_1600w_0.jpg","thumbnail":"{{context_path}}/content/resources/179cb09e-2ccf-4562-a214-68334986974e_source-aspect-ratio_1600w_0.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mx7unvt0-brit3s2u9</odePageId>
+      <odeBlockId>block-mx7usi1i-yik1c2oi6</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>info</iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx7unvt0-brit3s2u9</odePageId>
+          <odeBlockId>block-mx7usi1i-yik1c2oi6</odeBlockId>
+          <odeIdeviceId>idevice-1796320408661-q0qd7bxiz</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En “aquellos tiempos” de la década de los años 70/80, preguntar en la Isla por Manuel Ramírez Foncubierta, (Manolo Bigote) nos indicaban que se trataba de un chico que profesionalmente trabajaba con el Iso carro de la Comercial Terrestre Marítima –Comaritima- (empresa de transportes de paquetes y mercancías) en el despacho de la calle Las Cortes, junto al 45 (café existente donde hoy se encuentra “el Balandro”, esquina con Hermanos Laulhé).</p>
+<p>Manolo al entregar paquetes por los comercios y refinos de San Fernando, no dejaba de mantener en todo momento charlas y tertulias sobre la carga de los pasos. En el ámbito de los cargadores, Manolo Ramírez, era popularmente conocido como “Manolo Bigote”. Un cargador de pasos de la cuadrilla de Nicolás Carrillo que tuvo la oportunidad, y no la desaprovechó, de dirigir como Capataz de Paso del Nazareno, a los cargadores de las últimas dos décadas (1982/2005).</p>
+<p> Manolo «bigote». Rodeado de componentes de la cuadrilla del Nazareno en la década de los años 90. Fotografía cedida por Guillermo Rodríguez Romero<br />Manolo con un “bigote” de los que hay que trabajar constantemente para mantener la simetría particular del mismo, supo mantener lo aprendido de sus antecesores, y conseguir para el mundo de la carga isleña, una trayectoria de reconocida labor que los que le sustituyen, lo llevan como lección aprendida de lo que debe ser un Capataz en la calle, y, como persona, para los componentes bajo los pasos.</p>
+<p> Manuel Ramírez Foncubierta. «Bigote» Capataz del Nazareno 1982/2005. Fotografía publicada en San Fernando Información 2006.<br />Manolo “bigote” no se retira. Deja de salir en la Semana Santa después de tener parte activa en ella 52 años. Manolo Ramírez, seguirá visitando los mismos lugares y teniendo a tantos conocidos que no dejará de hablar de Semana Santa. El tiempo al igual que antes le ocurriera a otros cargadores y capataces de la Isla, le ha llevado a partir de ahora, ver al Nazareno de otra manera distinta a la acostumbrada.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796320408661-q0qd7bxiz","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En “aquellos tiempos” de la década de los años 70/80, preguntar en la Isla por Manuel Ramírez Foncubierta, (Manolo Bigote) nos indicaban que se trataba de un chico que profesionalmente trabajaba con el Iso carro de la Comercial Terrestre Marítima –Comaritima- (empresa de transportes de paquetes y mercancías) en el despacho de la calle Las Cortes, junto al 45 (café existente donde hoy se encuentra “el Balandro”, esquina con Hermanos Laulhé).</p>\n<p>Manolo al entregar paquetes por los comercios y refinos de San Fernando, no dejaba de mantener en todo momento charlas y tertulias sobre la carga de los pasos. En el ámbito de los cargadores, Manolo Ramírez, era popularmente conocido como “Manolo Bigote”. Un cargador de pasos de la cuadrilla de Nicolás Carrillo que tuvo la oportunidad, y no la desaprovechó, de dirigir como Capataz de Paso del Nazareno, a los cargadores de las últimas dos décadas (1982/2005).</p>\n<p> Manolo «bigote». Rodeado de componentes de la cuadrilla del Nazareno en la década de los años 90. Fotografía cedida por Guillermo Rodríguez Romero<br />Manolo con un “bigote” de los que hay que trabajar constantemente para mantener la simetría particular del mismo, supo mantener lo aprendido de sus antecesores, y conseguir para el mundo de la carga isleña, una trayectoria de reconocida labor que los que le sustituyen, lo llevan como lección aprendida de lo que debe ser un Capataz en la calle, y, como persona, para los componentes bajo los pasos.</p>\n<p> Manuel Ramírez Foncubierta. «Bigote» Capataz del Nazareno 1982/2005. Fotografía publicada en San Fernando Información 2006.<br />Manolo “bigote” no se retira. Deja de salir en la Semana Santa después de tener parte activa en ella 52 años. Manolo Ramírez, seguirá visitando los mismos lugares y teniendo a tantos conocidos que no dejará de hablar de Semana Santa. El tiempo al igual que antes le ocurriera a otros cargadores y capataces de la Isla, le ha llevado a partir de ahora, ver al Nazareno de otra manera distinta a la acostumbrada.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx7uxd4m-7tifkjs3a</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>FIN</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>FIN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>FIN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx7uxd4m-7tifkjs3a</odePageId>
+      <odeBlockId>block-mxbsnnwx-gvmn2m93l</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx7uxd4m-7tifkjs3a</odePageId>
+          <odeBlockId>block-mxbsnnwx-gvmn2m93l</odeBlockId>
+          <odeIdeviceId>idevice-1796558688464-76plllrg8</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: left;"><img src="{{context_path}}/content/resources/Cañaílla sonriente dando la bienvenida.png" title="Cañailla" width="440" height="352" alt="" /> ¿Qué os ha parecido eh..? Interesante verdad, pues encantado de haberte podido enseñar mi isla, ¡ahora tu también puedes decir que eres un poco <em>Cañailla!</em></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796558688464-76plllrg8","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: left;\"><img src=\"{{context_path}}/content/resources/Cañaílla sonriente dando la bienvenida.png\" title=\"Cañailla\" width=\"440\" height=\"352\" alt=\"\" /> ¿Qué os ha parecido eh..? Interesante verdad, pues encantado de haberte podido enseñar mi isla, ¡ahora tu también puedes decir que eres un poco <em>Cañailla!</em></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mx7uxd4m-7tifkjs3a</odePageId>
+      <odeBlockId>block-mx7v3ros-no4n17jez</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName>alert</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx7uxd4m-7tifkjs3a</odePageId>
+          <odeBlockId>block-mx7v3ros-no4n17jez</odeBlockId>
+          <odeIdeviceId>idevice-1796320934379-x28t18vu8</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1796320934379-x28t18vu8" title="" href="{{context_path}}/content/resources/Captura de pantalla_3-12-2026_1929_www.canva.com.jpeg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Captura de pantalla_3-12-2026_1929_www.canva.com.jpeg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796320934379-x28t18vu8","img_0":{"img":"{{context_path}}/content/resources/Captura de pantalla_3-12-2026_1929_www.canva.com.jpeg","thumbnail":"{{context_path}}/content/resources/Captura de pantalla_3-12-2026_1929_www.canva.com.jpeg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
